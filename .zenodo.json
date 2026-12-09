@@ -1,0 +1,25 @@
+{
+  "title": "On Temperley-Lieb subfactors of R",
+  "description": "<p>Preprint (20 pages, PDF, LaTeX source and computational checks).</p><p>For every integer N ≥ 4 we construct a finite commuting square whose vertical iteration produces a Temperley–Lieb subfactor of the hyperfinite factor R having index N. Stars with one infinite arm give the rational indices N = d + 1/(d − 2) for every degree d ≥ 4. A double cover of a 6-vertex fusion graph gives an example at index (sin(3π/7)/sin(π/7))² = 5.04891…</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Chat 6.2"
+    }
+  ],
+  "keywords": [
+    "Temperley-Lieb subfactors",
+    "Jones index",
+    "hyperfinite factor",
+    "commuting squares",
+    "biunitary connections",
+    "quantum permutation groups",
+    "Clifford algebras"
+  ]
+}
