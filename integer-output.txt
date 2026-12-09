@@ -1,0 +1,39 @@
+|<s,t>| = 8
+N=4: magic True, square+rational True, right column connected True
+N=5: magic True, square+rational True, right column connected True
+N=6: magic True, square+rational True, right column connected True
+N=7: magic True, square+rational True, right column connected True
+N=8: magic True, square+rational True, right column connected True
+
+Fix(u^k) for the Hopf image: (dim, Catalan(k), dim for S_N = #partitions with <= N blocks)
+  N=4 k=1: (1, 1, 1)
+  N=4 k=2: (2, 2, 2)
+  N=4 k=3: (5, 5, 5)
+  N=4 k=4: (14, 14, 15)
+  N=4 k=5: (42, 42, 51)
+  N=4 k=6: (132, 132, 187)
+  N=5 k=1: (1, 1, 1)
+  N=5 k=2: (2, 2, 2)
+  N=5 k=3: (5, 5, 5)
+  N=5 k=4: (14, 14, 15)
+  N=5 k=5: (42, 42, 52)
+  N=5 k=6: (132, 132, 202)
+  N=6 k=1: (1, 1, 1)
+  N=6 k=2: (2, 2, 2)
+  N=6 k=3: (5, 5, 5)
+  N=6 k=4: (14, 14, 15)
+  N=6 k=5: (42, 42, 52)
+  N=6 k=6: (132, 132, 203)
+  N=7 k=1: (1, 1, 1)
+  N=7 k=2: (2, 2, 2)
+  N=7 k=3: (5, 5, 5)
+  N=7 k=4: (14, 14, 15)
+  N=7 k=5: (42, 42, 52)
+  N=8 k=1: (1, 1, 1)
+  N=8 k=2: (2, 2, 2)
+  N=8 k=3: (5, 5, 5)
+  N=8 k=4: (14, 14, 15)
+  N=8 k=5: (42, 42, 52)
+
+Control: dihedral block replaced by the classical point (1 2), expect the S_N value 15
+  N=5 classical control k=4: (15, 14, 15)

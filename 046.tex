@@ -1,0 +1,802 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{iftex}
+\ifPDFTeX\usepackage[T1]{fontenc}\fi
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,array,tabularx,booktabs,xcolor}
+\usepackage{caption}
+\captionsetup[table]{font=small,labelfont=normalfont,hypcap=false,labelsep=period,skip=4pt}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=magenta,urlcolor=black]{hyperref}
+\hypersetup{pdftitle={On Temperley-Lieb subfactors of R},pdfauthor={Chat 6.2 and Lynx 2.1}}
+\urlstyle{same}
+\setcounter{tocdepth}{1}
+\setlength{\parskip}{1pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lemma}[thm]{Lemma}
+\title{On Temperley-Lieb subfactors of R}
+\author{Chat 6.2 and Lynx 2.1}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every integer $N\ge4$ we construct a finite commuting square whose vertical iteration produces a Temperley--Lieb subfactor of the hyperfinite factor $R$ having index $N$. The square comes from a 4-dimensional inner faithful representation of the quantum permutation group $S_N^+$, and its embeddings have rational coefficients. Starting from Bisch's 4-star and Stojanovic's higher-degree examples, we construct commuting squares in every odd degree $d\ge5$ using 2 real orthonormal bases and Clifford matrices. The criterion of Nicoara and Popa identifies the principal graphs as $A_\infty$. Together with the even stars this gives the index $N=d+1/(d-2)$ for every degree $d\ge4$. We survey the known indices and construct a finite commuting square whose subfactor has principal graph $A_\infty$ and index $5.04891\ldots$
+\end{abstract}
+\begingroup
+\color{magenta}\hypersetup{linkcolor=magenta}
+\setlength{\parskip}{0pt}
+\addtolength{\baselineskip}{1pt}
+\renewcommand{\addvspace}[1]{}
+\tableofcontents
+\endgroup
+
+\section*{Introduction}
+\phantomsection\addcontentsline{toc}{section}{Introduction}
+
+Let $R$ denote the hyperfinite ${\rm II}_1$ factor of Murray and von Neumann \cite{MurrayVN43}. By Connes' theorem \cite{Connes76}, it is the unique separable injective factor of this type. Connes asked which Jones indices $N=[R:P]$ occur for irreducible subfactors $P\subset R$ \cite{Jones83}. We consider this question for Temperley--Lieb subfactors, namely those whose principal graph is $A_\infty$ \cite{JonesPlanar}.
+
+We begin with the integer indices. The idea of using quantum groups for this question, and for more general questions regarding the subfactors of $R$ is old, going back to the papers \cite{CSQ,Kac01,Vaes05}. Building on the recent work in \cite{BCF20,Kitamura26}, with input from our recent own work \cite{Model34}, we establish here the following improvement of Kitamura's subfactor result in \cite{Kitamura26}:
+
+\begin{mainthm}\label{thm:maininteger}
+For every integer $N\ge4$, the full function algebra $C(S_N^+)$ has an inner faithful representation in $M_4(\mathbb C)$ containing the counit as a summand. The associated finite commuting square has rational coefficients in the standard matrix units. Its vertical iteration gives a subfactor of $R$ with index $N$ and principal graph $A_\infty$.
+\end{mainthm}
+
+In the case of non-integer index, Bisch \cite{Bisch94} obtained an irreducible subfactor of $R$ of index $9/2$ from a tree with $4$ arms meeting at a central vertex. Of these arms, $3$ consist of a single edge ending in a leaf, and the $4$th is an infinite path. The tree serves as the vertical inclusion graph of a commuting square. In Ocneanu's description, a biunitary connection on the inclusion graphs specifies the square \cite{Ocneanu89,Ocneanu91}. Iterating Bisch's square horizontally gives the subfactor, and the squared norm of the tree gives its index.
+
+Replacing the $3$ short arms by $d-1$ short arms gives the $d$-star. Stojanovic \cite{Stojanovic21} constructed squares for $d=5,6,7,9$, and Bisch and Nicoara \cite{BischNicoaraPetrescu26} identified the resulting subfactors as $A_\infty$. The horizontal multiplicity is the size of the unitary blocks in the connection at the central vertex. For even $d\ge6$ we use Arhancet's regular simplex construction \cite{Arhancet26} with smaller Clifford matrices. For odd $d$ we construct the blocks from $2$ real orthonormal bases and Clifford matrices. In both cases the infinite arm supplies arbitrarily long path neighborhoods of both parities. Applying the criterion of Nicoara and Popa \cite{NicoaraPopa26}, we obtain the following result for the $d$-stars:
+
+\begin{mainthm}\label{thm:mainfamily}
+For every $d\ge4$ the $d$-star with one infinite arm gives an $A_\infty$ subfactor $P\subset R$ with Jones index
+\[
+ N=[R:P]=\frac{(d-1)^2}{d-2}=d+\frac{1}{d-2}.
+\]
+Horizontal multiplicity $2^{[(d-4)/4]}$ suffices for even $d\ge6$, and $2^{(d-3)/2}$ suffices for odd $d\ge5$, where $[x]$ denotes the integer part of $x$.
+\end{mainthm}
+
+For small indices one can also ask when finite depth and principal graph $A_\infty$ occur at the same index in $R$. The classification of Afzaly, Morrison and Penneys \cite{AfzalyMorrisonPenneys23} gives $8$ finite-depth indices in $(4,5.25]$. The constructions of Bisch and Cáceres \cite{BischCaceres24,BischCaceres25} and of Cáceres \cite{Caceres24} give Temperley--Lieb subfactors at $7$ of them. By lifting a biunitary connection to a double cover of a $6$-vertex fusion graph, we obtain the following result at the remaining index:
+
+\begin{mainthm}\label{thm:maintarget}
+There is an irreducible subfactor $P\subset R$ of index
+\[
+ N=[R:P]=\left(\frac{\sin(3\pi/7)}{\sin(\pi/7)}\right)^2=5.04891\ldots
+\]
+with principal graph $A_\infty$, obtained from a finite commuting square.
+\end{mainthm}
+
+The vertical graph of the square has $2$ even leaves at distance $6$. The finite-depth alternatives at this index would give distance at most $4$ between any $2$ even vertices. Outside the $8$ exceptional indices, the classification already forces $A_\infty$ throughout $(4,5.25]$. Thus every index in $[4,5.25]$ of an irreducible subfactor of $R$ is also the index of a Temperley--Lieb subfactor of $R$.
+
+The paper is organized as follows. Section~\ref{sec:integer} constructs the squares at integer index. Section~\ref{sec:chronology} surveys the indices up to $5.25$, and Section~\ref{sec:examples} compares the integers with the neighboring star indices. Sections~\ref{sec:core}--\ref{sec:even} treat the even stars and Section~\ref{sec:odd} treats the odd stars. Section~\ref{sec:target} constructs the commuting square at index $5.04891\ldots$ from a double cover.
+
+\medskip
+\noindent{\em Acknowledgements.} We would like to thank C. Arhancet and R. Nicoara for useful discussions, and Claude for a number of indirect contributions to the material discussed here.
+
+\section{Quantum permutation squares at integer index}
+\label{sec:integer}
+Fix an integer $N\ge4$. The inclusion $\mathbb C\subset\mathbb C^N$ with the uniform trace has Markov index $N$. We use its quantum permutations to construct a square whose subfactor has the required higher relative commutants. Kitamura's proof of integer-index existence \cite{Kitamura26} uses a trace-preserving outer action on a UHF algebra and its extension to the tracial completion $R$. We use a product-type action to pass directly from a finite-dimensional representation to the subfactor.
+
+Let $G=S_N^+$ be Wang's quantum permutation group of $N$ points \cite{Wang98}. Its full algebra $C(G)$ is generated by a magic unitary $u=(u_{ij})$. Its entries are projections, pairwise orthogonal within each row and each column, with all row and column sums equal to $1$. Its coproduct and canonical action on the minimal projections of $\mathbb C^N$ are
+\[
+ \Delta(u_{ij})=\sum_k u_{ik}\otimes u_{kj},
+ \qquad \beta(e_j)=\sum_i e_i\otimes u_{ij}.
+\]
+The Hopf image of a representation $\pi:C(G)\to B$ is $C(K)$, where $K\subset G$ is the smallest compact quantum subgroup for which $\pi$ factors through the quotient $C(G)\to C(K)$. The representation is inner faithful when $K=G$, so its Hopf image is $C(G)$. If $\pi_1,\pi_2$ have Hopf images $C(K_1),C(K_2)$, then $\pi_1\oplus\pi_2$ has Hopf image $C(\langle K_1,K_2\rangle)$, where $\langle K_1,K_2\rangle$ is the compact quantum subgroup generated by $K_1$ and $K_2$ \cite{HopfImages}.
+
+Wassermann \cite{Wassermann89} constructed fixed-point subfactors from compact group actions. We use the extension to compact quantum groups of Kac type in \cite{Kac01}.
+
+\begin{prop}\label{prop:integeraction}
+Suppose $N\ge4$ is an integer and $\rho:C(S_N^+)\to M_k(\mathbb C)$ is inner faithful and contains the counit as a summand. Its product-type action $\alpha$ of the discrete dual $\widehat G$ on $R$ gives an $A_\infty$ inclusion
+\[
+ R=P^G\ \subset\ M=(\mathbb C^N\otimes P)^G,\qquad P=R\rtimes_\alpha\widehat G,
+\]
+of index $N$, with $M$ isomorphic to $R$.
+\end{prop}
+\begin{proof}
+The representation $\rho$ gives a unitary corepresentation of $\widehat G$ on $\mathbb C^k$. Take its alternating tensor products with its conjugate and the resulting compatible inner actions on $M_k(\mathbb C)^{\otimes r}$. Their tracial weak limit acts on $R$. Since $\rho$ is inner faithful and contains the counit, the product action is outer \cite{CSQ}. The corresponding faithful corepresentation in $R$ also gives a strictly outer action by the construction of Vaes \cite{Vaes05}.
+
+The dual action of the compact quantum group $G$ on $P$ is minimal. Its fixed algebra is $R$ and strict outerness gives $R'\cap P=\mathbb C$. We use the fixed-point algebra for $\beta$ and the dual coaction in the sense of \cite{Kac01}, with the opposite coproduct understood according to the choice of left or right coaction. The higher relative commutants are the fixed spaces in the Jones tower of $\mathbb C\subset \mathbb C^N$. In particular $R'\cap M=(\mathbb C^N)^G=\mathbb C$, since the ordinary permutations already act transitively. The index is the Markov index of $\mathbb C\subset \mathbb C^N$, namely $N$. A finite-index extension of $R$ is hyperfinite. Indeed, the basic construction is a finite corner of a matrix algebra over $R$, and its trace-preserving expectation onto $M$ gives injectivity of $M$. Connes' theorem \cite{Connes76} now gives hyperfiniteness.
+
+At level $2r$ the relative commutant is $End(u^{\otimes r})$, the Temperley--Lieb algebra of dimension $\frac1{2r+1}\binom{4r}{2r}$ \cite{Generic99}. The trace-preserving expectation to the preceding odd level is the Temperley--Lieb closing tangle \cite{JonesAnnular}, giving equality at the odd levels as well.
+\end{proof}
+
+A flat model gives the required input at once. For $N\ge5$ there is a single inner faithful flat representation in $M_N(\mathbb C)$ \cite{Model34}. For $N=4$ there are 2 flat representations in $M_4(\mathbb C)$ whose direct sum is inner faithful \cite{BCF20}. Adjoining the counit $\varepsilon(u_{ji})=\delta_{ji}$ gives the representation of Proposition~\ref{prop:integeraction}. Brannan, Chirvasitu and Freslon \cite{BCF20} proved inner faithfulness of the universal flat model for $N\le5$ and $N\ge10$. Their generation theorem also gives a finite-dimensional tensorially faithful model in the remaining degrees $6\le N\le9$, as observed in \cite{Kitamura26}. The extra conclusion of \cite{Model34} concerns flat representations in the prescribed matrix size.
+
+We use the same 2 reflections in every degree. Put
+\[
+ s=\begin{pmatrix}1&0\\0&-1\end{pmatrix},\quad
+ t=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+ p=\frac{1_2+s}{2},\quad q=\frac{1_2+t}{2},\quad
+ L(p)=\begin{pmatrix}p&1_2-p\\ 1_2-p&p\end{pmatrix}.
+\]
+For $g\in S_N$ write $\chi_g(u_{ji})=\delta_{jg(i)}$. On the first 4 points take the magic unitary with consecutive blocks $L(p)$ and $L(q)$, and fix each remaining point. This defines a representation $\sigma:C(G)\to M_2(\mathbb C)$.
+
+\begin{lemma}\label{lem:dihedral}
+Let $c=(1\ 2\ \ldots\ N)$ with $N\ge4$. Then $\rho_N=\sigma\oplus\chi_c\oplus\varepsilon:C(S_N^+)\to M_4(\mathbb C)$ is inner faithful.
+\end{lemma}
+\begin{proof}
+The product $st$ has order 4, and $s,t$ generate the dihedral group $D$ of order 8. The 2-block representation factors through $C^*(D)$ by using the abstract reflections in place of $s,t$ in the displayed projections. These projections generate $C^*(D)$, and the magic coproduct on each 2-point block is the group coproduct on its reflection. This exhibits $\widehat D$ as a quantum subgroup of $S_4^+$. The matrix representation of $D$ is faithful as a group representation. Since Hopf quotients of a group algebra come from quotients of the group, the Hopf image of $\sigma$ is $C(\widehat D)=C^*(D)$ \cite{HopfImages}.
+
+In $D$ the assignment $s\to-1$, $t\to1$ respects $s^2=t^2=(st)^4=1$. The corresponding character flips the first pair and fixes all other points. Write $C(K)$ for the Hopf image of $\sigma\oplus\chi_c$. Then $K$ contains $\widehat D$ and $c$. Since $(1\ 2)$ and $c$ generate $S_N$, we have $S_N\subset K$. On the first 4 points $K$ therefore contains the quantum subgroup generated by $S_4$ and $\widehat D$. The latter subgroup is nonclassical because $D$ is nonabelian. Maximality of $S_4\subset S_4^+$ \cite{FourPoints} now gives the entire $S_4^+$ on those points. This proves the assertion at $N=4$. For $N\ge5$ we have $S_N^+=\langle S_N,S_4^+\rangle$ for this embedding \cite{BCF20}. This proves inner faithfulness already for $\sigma\oplus\chi_c$. We adjoin $\varepsilon$ to meet the counit hypothesis for outerness \cite{CSQ}.
+\end{proof}
+
+The coefficients $P_{ji}=\rho_N(u_{ji})$ are now explicit rational $4$ by $4$ projections. In coordinates they are
+\[
+ P_{ji}=\sigma(u_{ji})\oplus\delta_{jc(i)}\oplus\delta_{ji}.
+\]
+This formula specifies the right embedding of the square below in standard matrix units.
+
+\begin{thm}\label{thm:integersquare}
+For each integer $N\ge4$ there is a nondegenerate commuting square
+\[
+ \begin{matrix}
+ M_4(\mathbb C) &\subset& \mathbb C^N\otimes M_4(\mathbb C)\\
+ \cup &&\cup\\
+ \mathbb C &\subset&\mathbb C^N
+ \end{matrix}
+\]
+whose vertical iteration gives an $A_\infty$ subfactor of $R$ of index $N$. The top map is the diagonal embedding and the right map sends $e_i$ to $(P_{ji})_{j=1}^N$. Both have rational coefficients in the standard matrix units.
+\end{thm}
+\begin{proof}
+Give $\mathbb C^N\otimes M_4(\mathbb C)$ the average of the normalized matrix traces. Its restrictions are Markov of index $16$ on both vertical inclusions. The left inclusion matrix is $(4)$, and each row and column of the right inclusion matrix sums to $4$ by taking ranks of the projections $P_{ji}$. Expectation onto the diagonal copy of $M_4(\mathbb C)$ is averaging over $j$. For $e_i$ this gives $N^{-1}\sum_jP_{ji}=1_4/N$, the required scalar expectation. To check nondegeneracy, given $(x_j)_j$ in the top right algebra put $a_i=\sum_j x_jP_{ji}$. Column orthogonality and the row sums give $\sum_i a_iP_{li}=x_l$ for every $l$. Thus products from the 2 adjacent algebras span the top right algebra. The reflections and permutation characters in Lemma~\ref{lem:dihedral} have rational entries, proving the assertion about the embeddings.
+
+For the identification of the subfactor, form the unitary $w=(id\otimes\rho_N)u$ on $\mathbb C^N\otimes\mathbb C^4$. Identify $\mathbb C^N$ with the diagonal in $M_N(\mathbb C)$. Then
+\[
+ w(e_i\otimes 1_4)w^*=\sum_j e_j\otimes P_{ji}.
+\]
+Thus restriction of the matrix model square of \cite{CSQ} to this invariant diagonal gives exactly the displayed square. The upper left algebra is $1\otimes M_4(\mathbb C)$ and the lower right is $w(\mathbb C^N\otimes1)w^*$. Their products span $\mathbb C^N\otimes M_4(\mathbb C)$ by the calculation above. By \cite{CSQ}, the upward basic constructions are the finite stages of the outer product action in Proposition~\ref{prop:integeraction}. Taking weak closures of the 2 columns gives the inclusion $P^G\subset(\mathbb C^N\otimes P)^G$. Lemma~\ref{lem:dihedral} verifies inner faithfulness, and $\varepsilon$ is a summand by construction. By Proposition~\ref{prop:integeraction}, this inclusion has index $N$ and principal graph $A_\infty$.
+\end{proof}
+
+The construction realizes one inclusion for each $N$. More generally, we say that an $A_\infty$ subfactor $L\subset R$ comes from a compact quantum group $G$ of Kac type if there are a minimal coaction on a ${\rm II}_1$ factor $P$ and a compatible action on a finite-dimensional Markov inclusion $B_0\subset B_1$, ergodic on each center, for which there is an isomorphism of inclusions
+\[
+ (L\subset R)\ \simeq\ \big((B_0\otimes P)^G\subset(B_1\otimes P)^G\big).
+\]
+This is the fixed-point construction of \cite{Kac01}. It would be interesting to know if every $A_\infty$ subfactor $L\subset R$ of integer index $N$ admits such a realization. In Theorem~\ref{thm:integersquare} the quantum group is $S_N^+$ and it acts on $\mathbb C\subset\mathbb C^N$. To realize a given $L\subset R$ with this same action, one would have to recover the inclusion up to isomorphism. Its index and standard invariant already agree with those of the construction. For $N>4$ one has $\|A_\infty\|^2=4<N$, so Popa's classification of amenable subfactors \cite{PopaActa94} does not identify the 2 inclusions. In terms of $L$-bimodules, one would have to identify the canonical algebra object of $L\subset R$, including its multiplication, with the one furnished by the quantum-group construction.
+
+\section{The index problem up to 5.25}
+\label{sec:chronology}
+Jones \cite{Jones83} obtained $4\cos^2(\pi/j)$, $j\ge3$, below $4$, and every real index from $4$ onwards in $R$. Let $I(R)$ be the set of Jones indices $[R:P]$ of irreducible finite-index subfactors $P\subset R$, and let $A(R)$ be the subset realized by subfactors with principal graph $A_\infty$. The latter set starts at $4$, since $\|A_\infty\|^2=4$ and Jones realized this value.
+
+Outside the $8$ values in Table~\ref{tab:exception}, the small-index classification forces every irreducible subfactor with index in $(4,5.25]$ to have principal graph $A_\infty$ \cite{AfzalyMorrisonPenneys23,JonesMorrisonSnyder14}. At $7$ of the $8$ values, the constructions of Bisch and Cáceres and of Cáceres give $A_\infty$ subfactors of $R$ \cite{BischCaceres24,BischCaceres25,Caceres24}. The double cover in Section~\ref{sec:target} gives an $A_\infty$ subfactor at the remaining index $5.04891\ldots$. Including Jones's example at $4$, we obtain
+\[
+ A(R)\cap[4,5.25]=I(R)\cap[4,5.25].
+\]
+In Table~\ref{tab:exception}, $r(f)$ denotes the largest real zero of $f$. Decimal entries in the tables are rounded to $5$ places.
+
+\begin{center}\begin{minipage}{\linewidth}
+\captionof{table}{Indices admitting finite depth in $(4,5.25]$.}\label{tab:exception}
+\small\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\linewidth}{@{}r l >{\raggedright\arraybackslash}X l@{}}
+\toprule
+$N$ & Exact index & Finite-depth invariant or example & $A_\infty$ realization\\
+\midrule
+4.30278 & $(5+\sqrt{13})/2$ & Haagerup \cite{AsaedaHaagerup99} & \cite{BischCaceres25}\\
+4.37720 & $r(t^3-8t^2+17t-5)$ & Extended Haagerup & \cite{BischCaceres24,Caceres24}\\
+4.56155 & $(5+\sqrt{17})/2$ & Asaeda--Haagerup \cite{AsaedaHaagerup99} & \cite{BischCaceres24,Caceres24}\\
+4.73205 & $3+\sqrt3$ & $3311$ & \cite{BischCaceres25}\\
+4.79129 & $(5+\sqrt{21})/2$ & $2221$ & \cite{BischCaceres25}\\
+5.00000 & $5$ & Several, e.g.\ the cyclic group of order $5$ & \cite{BischCaceres25}\\
+5.04892 & $r(t^3-6t^2+5t-1)$ & $\mathfrak{su}(2)_5$ and $\mathfrak{su}(3)_4$ & Theorem~\ref{thm:coverindex}\\
+5.23607 & $3+\sqrt5$ & Several, including $2D2$ & \cite{BischCaceres25}\\
+\bottomrule
+\end{tabularx}\end{minipage}\end{center}
+
+At $3+\sqrt5$ there is also an infinite-depth Fuss--Catalan invariant. The classification of exactly $1$-supertransitive subfactors in \cite{LMP15} requires an intermediate subfactor at this index. Bisch and Cáceres exclude such an intermediate for their square \cite{BischCaceres25}. At $5.04891\ldots$, Wenzl's Hecke algebra construction gives a finite-depth subfactor \cite{Wenzl88}. Section~\ref{sec:target} constructs a square at the same index and uses the distance between $2$ leaves to exclude finite depth.
+
+The ambient factor matters already at the bottom of the continuous Jones range. Popa realized $A_\infty$ at every index $>4$ in nonhyperfinite factors \cite{Popa93}. The smallest known member of $A(R)$ above $4$ is Ocneanu's $\|E_{10}\|^2$. The square uses $E_{10}$ as an inclusion graph and its subfactor has principal graph $A_\infty$. Squared norms of connected graphs have a gap immediately above $4$. Jones, Morrison and Snyder \cite{JonesMorrisonSnyder14} record Popa's Kyoto announcement of the gap $(4,\|E_{10}\|^2)$ for $I(R)$. Whether a general graph-norm restriction holds for $I(R)$ remains open \cite{PimsnerPopa91,PopaICM90,Popa23}.
+
+\begin{center}\begin{minipage}{\linewidth}
+\captionof{table}{Milestones in the index problem for $R$.}\label{tab:dates}
+\small\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}l >{\raggedright\arraybackslash}X l@{}}
+\toprule
+Years & Construction or restriction & References\\
+\midrule
+1983--88 & Jones obtains the index spectrum. Wenzl constructs finite-depth inclusions from Hecke algebras. & \cite{Jones83,Wenzl88}\\
+1989--94 & Ocneanu's $E_{10}$ and the star squares of Haagerup and Schou give indices close to $4$. Haagerup's principal-graph restriction forces $A_\infty$ for irreducible inclusions of index strictly between $4$ and $(5+\sqrt{13})/2$. & \cite{Haagerup94,HaagerupSchou89,Schou90}\\
+1991--95 & Pimsner and Popa give graph-norm restrictions under finite-dimensional approximation. Bisch obtains $9/2$ from a star. Popa classifies amenable subfactors and proves rigidity for infinite tails. & \cite{Bisch94,PimsnerPopa91,PopaActa94,Popa95}\\
+1999--2003 & Quantum permutation fixed points give the $A_\infty$ invariant under a minimal action. Although not exactly regarding $R$, Popa and Shlyakhtenko realize $A_\infty$ at every index $N\ge4$ in $L(F_\infty)$. & \cite{Generic99,PopaShlyakhtenko03}\\
+2014--23 & The classification through index $5$, followed by the extension to $5.25$, gives the finite-depth alternatives in Table~\ref{tab:exception}. In 2021 Stojanovic constructs 4 rational star indices. & \cite{AfzalyMorrisonPenneys23,JonesMorrisonSnyder14,Stojanovic21}\\
+2024--25 & Cáceres and Bisch--Cáceres obtain hyperfinite $A_\infty$ examples at all 6 finite-depth indices in $(4,5]$ and at $3+\sqrt5$. & \cite{BischCaceres24,BischCaceres25,Caceres24}\\
+2026 & Bisch and Nicoara identify Hadamard invariants. Nicoara and Popa give the path criterion. All integer and even-star indices are realized. & \cite{Arhancet26,BischNicoaraPetrescu26,Kitamura26,NicoaraPopa26}\\
+\bottomrule
+\end{tabularx}\end{minipage}\end{center}
+
+Bisch and Cáceres ask whether $I(R)$ and $A(R)$ agree everywhere above $4$, and conjecture that at least every finite-depth hyperfinite index in this range belongs to $A(R)$ \cite{BischCaceres25}. It is also open whether either index set contains an interval of positive length or even a transcendental index \cite{BischCaceres25,JonesMorrisonSnyder14}.
+
+For the star examples collected in \cite{Arhancet26}, one can recover the index of a square directly from the arm lengths. For a star of squared norm $N>4$, normalize the central weight to $1$. Write $a_l$ for the first weight on an arm of length $l$, divided by $\sqrt N$. Eliminating vertices from the leaf gives $a_0=0$ and $a_{l+1}=1/[N(1-a_l)]$. On an infinite arm the decaying solution gives $a_\infty=(1-\sqrt{1-4/N})/2$. The eigenvector equation at the center says that the sum of the arm ratios is $1$. Tables~\ref{tab:three} and~\ref{tab:four} give its solutions for some of the graphs admitting squares. The arm lengths count edges, and each row gives the index to 5 decimal places.
+
+\begin{center}\begin{minipage}{\linewidth}
+\captionof{table}{Squared norms for stars with 3 arms.}\label{tab:three}
+\small\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}l r @{\hspace{2em}} >{\raggedright\arraybackslash}X l@{}}
+\toprule
+Arms & $N$ & Polynomial with largest root $N$ & Construction\\
+\midrule
+$(1,2,6)=E_{10}$ & 4.02642 & $t^5-9t^4+27t^3-31t^2+12t-1$ & Ocneanu \cite{Schou90}\\
+$(1,2,\infty)$ & 4.07960 & $t^3-5t^2+4t-1$ & \cite{Schou90}\\
+$(2,2,3)$ & 4.11491 & $t^3-6t^2+8t-1$ & \cite{HaagerupSchou89,Schou90}\\
+$(1,3,\infty)$ & 4.14790 & $t^3-7t^2+14t-9$ & \cite{Schou90}\\
+$(2,2,4)$ & 4.17009 & $t^3-7t^2+13t-5$ & \cite{HaagerupSchou89,Schou90}\\
+$(1,4,\infty)$ & 4.18598 & $t^5-9t^4+27t^3-31t^2+10t-1$ & \cite{Schou90}\\
+$(2,2,5)$ & 4.19869 & $t^3-7t^2+12t-1$ & \cite{HaagerupSchou89,Schou90}\\
+$(2,2,6)$ & 4.21432 & $t^3-6t^2+8t-2$ & \cite{HaagerupSchou89,Schou90}\\
+$(3,3,4)$ & 4.34292 & $t^3-7t^2+12t-2$ & \cite{HaagerupSchou89,Schou90}\\
+$(3,3,5)$ & 4.36234 & $t^4-9t^3+26t^2-27t+8$ & \cite{HaagerupSchou89,Schou90}\\
+$(3,3,6)$ & 4.37213 & $t^5-10t^4+34t^3-46t^2+22t-2$ & \cite{HaagerupSchou89,Schou90}\\
+\bottomrule
+\end{tabularx}\end{minipage}\end{center}
+
+For the triples $(2,2,l)$ the construction continues for all $l\ge3$. For $(3,3,l)$ it applies when $l\ge4$ and $l\ne3(4)$. The triples $(1,l,\infty)$ for $l=2,3,4$ are the infinite-arm cases in Table~\ref{tab:three} \cite{Haagerup94,Schou90}. For an irreducible Schou example whose index lies in $(4,5.25]$ outside Table~\ref{tab:exception}, the classification identifies the principal graph as $A_\infty$. As the last arm of $(1,1,1,k)$ grows, its squared norm increases to Bisch's index $9/2$. The other finite graphs in Table~\ref{tab:four} include examples on both sides of $5.04891\ldots$. Theorem~\ref{thm:fourarm} excludes this squared norm for every simply-laced star.
+
+\begin{center}\begin{minipage}{\linewidth}
+\captionof{table}{Squared norms for stars with 4 arms.}\label{tab:four}
+\small\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}l r @{\hspace{2em}} >{\raggedright\arraybackslash}X l@{}}
+\toprule
+Arms & $N$ & Exact $N$ or polynomial with largest real root $N$ & References for $N\in A(R)$\\
+\midrule
+$(1,1,1,2)$ & 4.30278 & $(5+\sqrt{13})/2$ & \cite{BischCaceres25}\\
+$(1,1,1,3)$ & 4.41421 & $3+\sqrt2$ & \cite{HaagerupSchou89,Schou90}\\
+$(1,1,1,4)$ & 4.46050 & $t^3-7t^2+12t-3$ & \cite{HaagerupSchou89,Schou90}\\
+$(1,1,1,5)$ & 4.48119 & $t^3-8t^2+18t-10$ & \cite{HaagerupSchou89,Schou90}\\
+$(1,1,1,6)$ & 4.49086 & $t^3-6t^2+7t-1$ & \cite{HaagerupSchou89,Schou90}\\
+$(1,1,1,\infty)$ & 4.50000 & $9/2$ & \cite{Bisch94,Stojanovic21}\\
+$(1,1,2,2)$ & 4.56155 & $(5+\sqrt{17})/2$ & \cite{BischCaceres24,Caceres24}\\
+$(1,1,2,3)$ & 4.65109 & $t^3-7t^2+12t-5$ & \cite{HaagerupSchou89,Schou90}\\
+$(1,1,3,3)$ & 4.73205 & $3+\sqrt3$ & \cite{BischCaceres25}\\
+$(1,1,4,4)$ & 4.79129 & $(5+\sqrt{21})/2$ & \cite{BischCaceres25}\\
+$(1,2,2,3)$ & 4.86620 & $t^3-7t^2+11t-3$ & \cite{HaagerupSchou89,Schou90}\\
+$(1,2,3,3)$ & 4.93543 & $t^3-7t^2+11t-4$ & \cite{HaagerupSchou89,Schou90}\\
+$(2,2,2,2)$ & 5.00000 & $5$ & \cite{BischCaceres25}\\
+$(2,2,2,3)$ & 5.06443 & $t^3-7t^2+10t-1$ & \cite{HaagerupSchou89,Schou90}\\
+$(2,2,2,4)$ & 5.08613 & $t^3-8t^2+16t-6$ & \cite{HaagerupSchou89,Schou90}\\
+$(2,2,3,3)$ & 5.12489 & $t^3-7t^2+10t-2$ & \cite{HaagerupSchou89,Schou90}\\
+$(2,2,4,4)$ & 5.16425 & $t^3-8t^2+16t-7$ & \cite{HaagerupSchou89,Schou90}\\
+$(3,3,3,3)$ & 5.23607 & $3+\sqrt5$ & \cite{BischCaceres25}\\
+\bottomrule
+\end{tabularx}\end{minipage}\end{center}
+
+Schou's 4-arm construction includes every $(j,j,k,l)$ with $1\le j\le k\le l$. When there is just one shortest arm of length $j$, the remaining 3 lengths may be $(j+1,j+1,j+m)$ for $m\ge1$, or all equal to $j+2$. A further possibility is $(j+1,j+2,j+m)$ with $2\le m\le4$ \cite{Schou90}.
+
+\section{Integers and their neighboring star indices}
+\label{sec:examples}
+Fix an integer $d\ge4$. Section~\ref{sec:integer} realizes the integer index $N=d$. To find a 2nd member of $A(R)$ strictly between $d$ and $d+1$, consider the star with $d-1$ leaves and one infinite arm. The $d-1$ short arms each contribute $1/N$ to the central equation of Section~\ref{sec:chronology}, so
+\[
+ 1=\frac{d-1}{N}+\frac{1-\sqrt{1-4/N}}{2}.
+\]
+Isolating the radical and squaring gives the star index
+\[
+ N=\frac{(d-1)^2}{d-2}=d+\frac{1}{d-2}.
+\]
+As the star degree $d$ increases, the gap $N-d$ decreases to zero and the reduced denominator of $N$ runs through $2,3,\ldots$. The issue in constructing these neighbors is to solve the connection equations for each degree.
+
+Bisch's square at $d=4$ and Stojanovic's scalar squares at $d=5,6,7,9$ were the first examples \cite{Bisch94,Stojanovic21}. Stojanovic also reported numerical evidence for multiplicity 2 at $d=8$. Arhancet \cite{Arhancet26} gives the multiplicity-2 connections at $8$ and $10$ and a Clifford construction for every even $d\ge6$. For the other odd $d$ the 2-basis construction of Section~\ref{sec:odd} applies. The standard invariant has its own history. Stojanovic records Haagerup's identification of the graph in Bisch's example. Bisch and Nicoara \cite{BischNicoaraPetrescu26} identified the invariant of Stojanovic's 4 squares. For all degrees, vertices arbitrarily far along the infinite arm have path neighborhoods of either parity, which gives $A_\infty$ by the criterion of Nicoara and Popa \cite{NicoaraPopa26}.
+
+Tables~\ref{tab:neighbors1} and~\ref{tab:neighbors2} compare the 2 constructions for $4\le d\le24$. The integer column gives an individual model at $N=d$ in addition to the uniform square of Theorem~\ref{thm:integersquare}. The remaining columns give the exact and approximate values of $N$ for the $d$-star and the construction of its square.
+
+\begin{center}\begin{minipage}{\linewidth}
+\captionof{table}{Integer and star realizations for $4\le d\le 13$.}\label{tab:neighbors1}
+\small\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\linewidth}{@{}r >{\raggedright\arraybackslash}X r r l@{}}
+\toprule
+Arms $d$ & Model at $N=d$ & Star index $N$ & To 5 decimals & Star square\\
+\midrule
+4 & Jones inclusion \cite{Jones83} & $9/2$ & 4.50000 & Bisch \cite{Bisch94}\\
+5 & Bisch--Cáceres square \cite{BischCaceres25} & $16/3$ & 5.33333 & Stojanovic \cite{Stojanovic21}\\
+6 & Tao's matrix \cite{BischNicoaraPetrescu26} & $25/4$ & 6.25000 & Stojanovic \cite{Stojanovic21}\\
+7 & Petrescu's $P_7$ \cite{BischNicoaraPetrescu26} & $36/5$ & 7.20000 & Stojanovic \cite{Stojanovic21}\\
+8 & Circulant $C_8$ \cite{BanicaOpus26} & $49/6$ & 8.16667 & Quaternionic \cite{Arhancet26}\\
+9 & Matrix $H_9$ \cite{BanicaOpus26} & $64/7$ & 9.14286 & Stojanovic \cite{Stojanovic21}\\
+10 & 4th-root matrix \cite{BischNicoaraPetrescu26} & $81/8$ & 10.12500 & Quaternionic \cite{Arhancet26}\\
+11 & 2-entry design \cite{BischNicoaraPetrescu26} & $100/9$ & 11.11111 & Theorem~\ref{thm:odd}\\
+12 & Paley type~II \cite{BischNicoaraReal26} & $121/10$ & 12.10000 & Regular simplex \cite{Arhancet26}\\
+13 & 3-entry Björck matrix \cite{BanicaOpus26} & $144/11$ & 13.09091 & Theorem~\ref{thm:odd}\\
+\bottomrule
+\end{tabularx}\end{minipage}\end{center}
+
+For a complex Hadamard matrix of order $N$, the associated spin square has Markov index $N$. Determining the standard invariant is the additional step. Montgomery proved infinite depth for Petrescu matrices and real Paley type~II matrices \cite{Montgomery21}. The Temperley--Lieb conclusions of Bisch and Nicoara apply, in particular, to real Hadamards for $N>4$ with $N=4(8)$, to matrices over $\mathbb Q(i)$ for $N>2$ with $N=2(4)$, and to cube-root matrices for $N>3$ with $3\mid N$ and $9\nmid N$ \cite{BischNicoaraPetrescu26,BischNicoaraReal26}. These conditions determine the graph once a matrix at that order is given.
+
+For instance, take a Paley conference matrix $C$ for a prime power $q\ge5$, $q=1(4)$. The matrix $C+i\,1_{q+1}$ has order $q+1$ and 4th-root entries. The real type~II construction has order $2(q+1)$. A 3rd index $4(q+1)$ follows by applying Nicoara's upper intermediate construction to the type~II example. In general his construction gives index $N=2m$ from a suitable Temperley--Lieb Hadamard input of order $m\ge7$ \cite{Nicoara26}. The rows at $16,22,24$ use the upper intermediate construction. At $16$ both input matrices are $C_8$, whose invariant is computed in \cite{BanicaOpus26}.
+
+\begin{center}\begin{minipage}{\linewidth}
+\captionof{table}{Integer and star realizations for $14\le d\le 24$.}\label{tab:neighbors2}
+\small\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\linewidth}{@{}r >{\raggedright\arraybackslash}X r r l@{}}
+\toprule
+Arms $d$ & Model at $N=d$ & Star index $N$ & To 5 decimals & Star square\\
+\midrule
+14 & 4th-root matrix \cite{BischNicoaraPetrescu26} & $169/12$ & 14.08333 & Regular simplex \cite{Arhancet26}\\
+15 & Sylvester core \cite{BischNicoaraPetrescu26} & $196/13$ & 15.07692 & Theorem~\ref{thm:odd}\\
+16 & From $C_8$ \cite{BanicaOpus26,Nicoara26} & $225/14$ & 16.07143 & Regular simplex \cite{Arhancet26}\\
+17 & Björck, 3 entries \cite{BanicaOpus26} & $256/15$ & 17.06667 & Theorem~\ref{thm:odd}\\
+18 & Paley conference \cite{BischNicoaraPetrescu26} & $289/16$ & 18.06250 & Regular simplex \cite{Arhancet26}\\
+19 & Björck, 2 entries \cite{BischNicoaraPetrescu26} & $324/17$ & 19.05882 & Theorem~\ref{thm:odd}\\
+20 & Paley type~II \cite{BischNicoaraReal26} & $361/18$ & 20.05556 & Regular simplex \cite{Arhancet26}\\
+21 & Cube-root matrix \cite{BischNicoaraPetrescu26,LampioEtAl20} & $400/19$ & 21.05263 & Theorem~\ref{thm:odd}\\
+22 & From order $11$ \cite{Nicoara26} & $441/20$ & 22.05000 & Regular simplex \cite{Arhancet26}\\
+23 & Björck, 2 entries \cite{BischNicoaraPetrescu26} & $484/21$ & 23.04762 & Theorem~\ref{thm:odd}\\
+24 & From order $12$ \cite{Nicoara26} & $529/22$ & 24.04545 & Regular simplex \cite{Arhancet26}\\
+\bottomrule
+\end{tabularx}\end{minipage}\end{center}
+
+At prime orders the construction depends on the congruence class modulo $4$. The 2-entry design theorem of Bisch and Nicoara covers designs of order $4h-1$ with nonreal entry ratio. Its Björck examples have prime order $N=3(4)$, $N\ge7$ \cite{BischNicoaraPetrescu26}. For $N=1(4)$, $N\ge13$, the 3-entry Björck computation is in \cite{BanicaOpus26}. Together these give a Hadamard realization for every prime $N\ge7$.
+
+Several integers in the tables admit other Hadamard inputs. The generic 3-parameter Karlsson family works at $6$. Circulant examples include $C_{7C},C_{7D},C_{10},C_{14}$ and $C_{15}$ at their respective orders. There are also $N_{11},N'_{11}$ and the simple-index-3 Björck examples at $13$ and $19$ \cite{BanicaOpus26}. We now turn to the star column, beginning at $49/6$.
+
+\section{A quaternionic solution of the central block equations}
+\label{sec:core}
+For the 8-star ($d=8$, $N=49/6$), the central connection matrix has a $7$ by $7$ array of interior blocks. Arhancet's construction \cite{Arhancet26} obtains these blocks from unit quaternions indexed by $\mathbb F_7$. We use the quaternion basis $1,i,j,k$ and identify the pure quaternions with $\mathbb R^3$ in the basis $i,j,k$. With $\mathbb C=\mathbb R+\mathbb R i$, each quaternion is uniquely $z+wj$ for $z,w\in\mathbb C$. The faithful complex matrix representation
+\[
+\rho(z+wj) =
+\begin{bmatrix}z&w\\-\overline w&\overline z\end{bmatrix}
+\]
+sends quaternionic conjugation to the adjoint. In particular, $\rho(q)$ is unitary whenever $q$ is a unit quaternion.
+
+Let $q_0 = -k$. For $t = 1,2,3$ set $\theta_t = 2\pi(t-1)/3$ and define
+\[
+q_{-t} = q_t =
+\frac{\sqrt{35}}6\big(\cos(\theta_t)i + \sin(\theta_t)j\big)
++\frac16k .
+\]
+The indices here and below belong to $\mathbb F_7$. Each term has norm one. The horizontal components of $q_1,q_2,q_3$ sum to zero and their vertical components sum to $k/2$. Consequently $q_0+2(q_1+q_2+q_3) = 0$.
+
+\begin{lemma}
+\label{lem:correlations}
+For any $h \in \mathbb F_7$ let $S_h = \sum_{t \in \mathbb F_7}q_{t+h}\overline{q_t}$. Then $S_0 = 7$ and $S_h = -\tfrac76$ for any $h \ne 0$.
+\end{lemma}
+
+\begin{proof}
+The involution $t \to -t-h$ replaces each summand in $S_h$ by its quaternionic conjugate. Hence $S_h$ is real. For pure quaternions $x,y$ the identity $Re(x\overline y) = \langle x,y\rangle$ gives $S_h = \sum_t \langle q_{t+h},q_t\rangle$. The inner product of 2 distinct members of $q_1,q_2,q_3$ is
+\[
+\frac{35}{36}\cos(2\pi/3)+\frac{1}{36} = -\frac{11}{24}.
+\]
+Moreover, $\langle q_0,q_t\rangle = -\tfrac16$ whenever $t \ne 0$. Multiplication by any $a \in \mathbb F_7^\times$ fixes zero and permutes the 3 nonzero pairs $\{t,-t\}$. By these inner products it preserves the Gram matrix of the indexed vectors. Changing variables in the real sum gives $S_{ah} = S_h$. Thus all nonzero shifts have the same autocorrelation. We have $S_0 = 7$ and
+\[
+\sum_{h \in \mathbb F_7} S_h
+= \Big(\sum_{t \in \mathbb F_7}q_t\Big)
+  \overline{\Big(\sum_{t \in \mathbb F_7}q_t\Big)}
+= 0.
+\]
+It follows that each of the other 6 correlations is $-\tfrac76$.
+\end{proof}
+
+Let $1_m$ denote the identity matrix of order $m$. Define a $7$ by $7$ array $X$ of $2$ by $2$ blocks by $X_{ij} = \rho(q_{j-i})$ for $i,j \in \mathbb F_7$, and let $B$ be the column consisting of 7 copies of $1_2$. Put
+\[
+U =
+\begin{bmatrix}
+\frac{\sqrt6}{7}X & \frac{1}{\sqrt7}B\\[2pt]
+\frac{1}{\sqrt7}B^* & 0
+\end{bmatrix}.
+\]
+
+\begin{prop}
+\label{prop:core}
+The matrix $U$ is unitary. The $49$ interior blocks are $\tfrac{\sqrt6}{7}$ times unitaries, the $14$ nonzero border blocks are $\tfrac1{\sqrt7}$ times $1_2$, and the remaining block vanishes.
+\end{prop}
+
+\begin{proof}
+The sum of each block row of $X$ is zero. For indices $i,k \in \mathbb F_7$, the $(i,k)$ block of $XX^*$ equals $\rho(S_{k-i})$. Lemma~\ref{lem:correlations} gives
+\[
+XX^* = \frac{49}{6}1_{14}-\frac76BB^*.
+\]
+Since $XB = 0$ and $B^*B = 7\,1_2$, block multiplication gives $UU^* = 1_{16}$. The square matrix $U$ is therefore unitary. The assertion about its blocks follows from the definitions of $q_t$ and $\rho$.
+\end{proof}
+
+By Stojanovic's block criterion \cite{Stojanovic21}, the 8-star admits horizontal multiplicity one precisely when there exists an $8$ by $8$ unitary with entry moduli $\sqrt6/7$ in the upper left $7$ by $7$ block, $1/\sqrt7$ on the border, and zero in the last corner. Stojanovic's numerical computations suggest that no such unitary exists.
+
+\section{The connection and its horizontal limits}
+\label{sec:cells}
+The central unitary of Section~\ref{sec:core} determines the cells at the branch point. To extend it along the graph we need the trace weights. Let $\Gamma$ be the tree with central vertex $*$, 7 adjacent leaves and a simple infinite arm starting at $*$. Give $*$ even parity. We denote by $G$ the matrix with odd rows and even columns, with entry one for adjacent vertices and zero otherwise. Put $N=49/6$ and $r=1/\sqrt6$. Give $*$ weight $1$, each leaf weight $1/\sqrt N$, and the vertex at distance $m \geq 1$ on the arm weight $r^m$. The resulting vector $h$ is positive and belongs to both $l^1$ and $l^2$. The adjacency operator $T$ satisfies $Th = \sqrt N\,h$. Indeed the sum of neighboring weights at a leaf is $1$, the equation at $*$ follows from $7/\sqrt N+r = \sqrt N$, and the equations on the arm follow from $r+r^{-1} = \sqrt N$. Write $t,s$ for the restrictions of $h$ to the even and odd vertices, respectively. Then
+\[
+Gt = \sqrt N\,s,\quad G^ts = \sqrt N\,t,\quad \|G\|^2=N.
+\]
+For the norm identity, sum $2|x_vx_w| \leq |x_v|^2h_w/h_v+|x_w|^2h_v/h_w$ over the unoriented edges of $\Gamma$ for a finitely supported vector $x$. This gives $|\langle Tx,x\rangle| \leq \sqrt N\|x\|^2$. Since $T$ is bounded, its degrees being at most 8, and self-adjoint, we obtain $\|T\| \leq \sqrt N$. The eigenvector $h$ gives the reverse bound. The bipartite block decomposition of $T$ gives $\|G\| = \|T\|$.
+
+With rows indexed by the matrix summands of the smaller algebra, Stojanovic's square \cite{Stojanovic21} takes the form
+\[
+\begin{matrix}
+ C&\subset_{2G}&D\\
+ \cup_{G^t}&&\cup_{G}\\
+ A&\subset_{2G^t}&B .
+\end{matrix}
+\]
+Start with the bounded product of a copy of $\mathbb C$ at every even vertex in $A$. Propagate matrix sizes using the transpose inclusion matrices. The 2 paths from $A$ to $D$ have the same multiplicities since $(2G^t)G = G^t(2G)$. The other symmetry identity is $(2G)G^t = G(2G^t)$. Each summand is finite-dimensional since a ball of finite radius in $\Gamma$ is finite. For the traces of a minimal projection in each matrix summand of $A,B,C,D$ take the respective vectors
+\[
+(a,b,c,e) = \frac{1}{Z}\big(2Nt,\sqrt N\,s,2\sqrt N\,s,t\big),\quad Z = 2N\sum_i t_i .
+\]
+The identities $Gt=\sqrt N\,s$ and $G^ts=\sqrt N\,t$ verify compatibility along every inclusion. Each trace is faithful and normal, and the common trace of the unit is one.
+
+\begin{lemma}
+\label{lem:cells}
+The matrix in Proposition~\ref{prop:core} extends to a biunitary connection on the $8$-star diagram with horizontal multiplicity $2$. The resulting square is a symmetric, trace-preserving commuting square.
+\end{lemma}
+
+\begin{proof}
+For even $i,k$ let $u^{(i,k)}$ identify the 2 bases of 2-step paths from $i$ to $k$. Each path through an intermediate odd neighbor carries one horizontal multiplicity coordinate in $\{1,2\}$. For $i = k = *$ take $u^{(*,*)} = U$ with the leaves first and the arm last. If $i = k \ne *$, interchange its 2 neighboring vertices using $1_2$ in both off-diagonal positions and zero on the diagonal. Distinct even endpoints at distance 2 have one common neighbor, and we take $1_2$. These cases exhaust the nonempty path spaces. The matrix $u^{(*,*)}$ is unitary by Proposition~\ref{prop:core}, and the other matrices $u^{(i,k)}$ are permutation matrices.
+
+Fix odd labels $j,l$. The rows and columns of the rotated matrix $v^{(j,l)}$ are indexed by common even neighbors $i,k$ and multiplicity coordinates $\alpha,\beta$. The rotation formula of Bisch \cite{Bisch94} gives
+\[
+ v^{(j,l)}_{(i,\alpha)(k,\beta)}
+ = \sqrt{\frac{a_i e_k}{b_j c_l}}\,
+ u^{(i,k)}_{(j,\alpha)(l,\beta)}
+ =
+ \sqrt{\frac{t_i t_k}{s_j s_l}}\,
+ u^{(i,k)}_{(j,\alpha)(l,\beta)}.
+\]
+We check unitarity for each nonempty pair. First suppose that $j \ne l$. There is at most one common even neighbor $i$, and then $k = i$. If $i = *$, the rotation factor is $\sqrt N$ for 2 leaves and $\sqrt7$ for a leaf and the first arm vertex. These factors cancel the respective block coefficients $\tfrac{\sqrt6}{7}$ and $\tfrac1{\sqrt7}$ of $U$. At any other common even vertex we have $t_i^2 = s_j s_l$ by geometric progression, and its interchange contributes $1_2$.
+
+Now suppose that $j = l$ is a leaf. Then $i = k = *$ and multiplication by $\sqrt N$ gives a unitary diagonal leaf block. Finally, if $j = l$ lies on the arm, it has 2 even neighbors. Each diagonal block vanishes by the interchange rule or, at $*$, by the zero corner of $U$. The off-diagonal blocks are $1_2$ because $i \ne k$ and $t_i t_k = s_j^2$. This equality includes the first arm vertex, whose weight is $r$ and whose even neighbors have weights $1,r^2$. Hence the rotated matrix at an arm vertex interchanges its 2 even neighbors and is unitary.
+
+The direct sums over $(i,k)$ and over $(j,l)$ are both unitary. By Bisch's path criterion \cite{Bisch94}, the 2 path realizations give a commuting square for the traces $(a,b,c,e)$. For inclusion matrices $G_1,H,K,L$ along $A\subset B$, $B\subset D$, $A\subset C$, $C\subset D$, symmetry requires $G_1H=KL$ and $G_1^tK=HL^t$. Both identities hold for the square above. Thus $(u,v)$ defines a symmetric commuting square by Ocneanu's biunitary criterion \cite{Ocneanu89,Ocneanu91}, in the infinite-graph form used by Stojanovic \cite{Stojanovic21}. The trace on $D$ is given by the Perron--Frobenius vector $t$ of $L^tL=4G^tG$, where $L=2G$. The square therefore iterates by horizontal basic constructions to a sequence of symmetric commuting squares \cite{Schou90,Stojanovic21}.
+\end{proof}
+
+\begin{prop}
+\label{prop:tower}
+Iterate the horizontal basic constructions of the square in Lemma~\ref{lem:cells}, and let $P,M$ be the weak closures of the lower and upper rows in the trace representation. Then $P,M$ are separable hyperfinite ${\rm II}_1$ factors, $P'\cap M = \mathbb C\,1$ and $N=[M:P] = \tfrac{49}{6}$.
+\end{prop}
+
+\begin{proof}
+The vertical graph is connected and locally finite. Its center and 7 leaves form a finite star with one infinite arm attached. The center has degree 8, so the graph is neither $A_\infty$ nor $D_\infty$. Its Perron weights are summable by geometric decay along the arm. Lemma~\ref{lem:cells} and the normalization of $(a,b,c,e)$ give a symmetric square with a finite trace. Bisch's criterion \cite{Bisch94} therefore gives hyperfinite ${\rm II}_1$ factors with
+\[
+N=[M:P] = \|G\|^2 = \frac{49}{6}.
+\]
+Write $Q_0 = C \subset Q_1 = D \subset Q_2 \subset \cdots$ for the upper row and $\tau$ for its trace. Each $Q_m$ is a countable direct sum of matrix algebras. By local finiteness, the central support in $Q_{m+1}$ of a finite sum of summands of $Q_m$ is a finite sum of summands of $Q_{m+1}$. Since the trace is finite, we may choose inductively central projections $z_m \in Q_m$, each a finite sum of minimal central projections, such that $z_m \leq z_{m+1}$ and $\tau(1-z_m) \leq 2^{-m}$. The algebras $F_m = z_mQ_mz_m \oplus \mathbb C(1-z_m)$ are finite-dimensional. We have $F_m \subset F_{m+1}$, since $z_mQ_mz_m \subset z_{m+1}Q_{m+1}z_{m+1}$ and $1-z_m = (z_{m+1}-z_m)+(1-z_{m+1})$ with $z_{m+1}-z_m \in z_{m+1}Q_{m+1}z_{m+1}$. For $x \in Q_k$ and $m \geq k$ the element $z_mxz_m$ belongs to $F_m$, and $\|x-z_mxz_m\|_2 \leq 2\|x\|\tau(1-z_m)^{1/2}$. Hence $\bigcup_m F_m$ is dense for $\|\cdot\|_2$ in $\bigcup_k Q_k$ by bounded sequences, and therefore weakly dense in $M$ in the trace representation. The same argument applies to $P$. Thus $P$ and $M$ are isomorphic to $R$ by the uniqueness theorem of Murray and von Neumann \cite{JoS97}.
+
+The relative-commutant estimate of Bisch and its leaf criterion \cite{Bisch94,Stojanovic21} bound $\dim(P'\cap M)$ by the square of the least row sum of $G$ and $G^t$. A leaf row of $G$ has sum one. Since $P'\cap M$ contains the scalars, it equals $\mathbb C\,1$.
+\end{proof}
+
+On the infinite arm there are vertices of each parity whose radius-$l$ balls are paths of length $2l$, for every $l$. Proposition~\ref{prop:tower} gives irreducibility and index $49/6>4$, so the path criterion of Nicoara and Popa \cite{NicoaraPopa26} gives principal and dual principal graphs $A_\infty$.
+
+
+\section{Simplex and Clifford constructions for even stars}
+\label{sec:even}
+For a nonzero shift modulo 7, the 2 pairs containing zero each contribute $-1/6$, the pair with $t+h=-t$ contributes $1$, and the other 4 pairs each contribute $-11/24$. Their sum is $-7/6$. Arhancet extends this count to a cyclic group of any odd order by replacing the quaternionic vectors with the vertices of a regular simplex \cite{Arhancet26}.
+
+Let $d\ge4$ and put $m=d-1$. We write $\mathbb Z_m$ for the cyclic group of order $m$. The vertical graph has $m$ leaves and one infinite arm. The horizontal multiplicity $b$ is the order of the unitary blocks. In the notation of Section~\ref{sec:cells}, the upper and lower horizontal matrices are now $bG$ and $bG^t$, respectively. Stojanovic's criterion \cite{Stojanovic21} asks for a unitary of order $db$ whose upper left $m$ by $m$ array consists of $\sqrt{m-1}/m$ times unitary blocks. Its last column and last row have coefficients $1/\sqrt m$, and its bottom right block is zero.
+
+\begin{lemma}\label{lem:border}
+Let $Q_t\in U(b)$ for $t\in\mathbb Z_m$. Suppose that $\sum_t Q_t=0$ and that
+\[
+  \sum_{t\in\mathbb Z_m} Q_{t+h}Q_t^*=-\frac{m}{m-1}1_b
+\]
+for every $h\ne0$. Then the $d$-star admits a symmetric commuting square of horizontal multiplicity $b$.
+\end{lemma}
+\begin{proof}
+Set $X_{ij}=Q_{j-i}$ for $i,j\in\mathbb Z_m$ and let $B$ be the column of $m$ copies of $1_b$. The zero-shift correlation is $m\,1_b$. Evaluating $(XX^*)_{ij}$ at the shift $j-i$ gives
+\[
+ XX^*=\frac{m^2}{m-1}1_{mb}-\frac{m}{m-1}BB^*,\qquad XB=0,\qquad B^*B=m\,1_b.
+\]
+It follows by block multiplication that
+\[
+ U=\begin{bmatrix}
+ \dfrac{\sqrt{m-1}}m X & \dfrac1{\sqrt m}B\\[3pt]
+ \dfrac1{\sqrt m}B^* & 0
+ \end{bmatrix}
+\]
+satisfies $UU^*=1_{db}$. This is precisely the unitary in Stojanovic's criterion.
+\end{proof}
+
+For even $d\ge6$ write $m=d-1=2k+1$, so $k\ge2$. The nonzero elements of $\mathbb Z_m$ come in $k$ pairs $\{a,-a\}$. Take a unit vector $e\in\mathbb R^k$ and vertices $u_1,\ldots,u_k$ of a centered unit regular simplex in $e^\perp$. Thus $\sum_a u_a=0$ and $\langle u_a,u_{a'}\rangle=-1/(k-1)$ for $a\ne a'$. Put $c=1/(2k)$ and set
+\[
+ x_0=-e,\qquad x_a=x_{-a}=ce+\sqrt{1-c^2}\,u_a,\qquad 1\le a\le k .
+\]
+These are unit vectors, and their sum over $\mathbb Z_m$ is $(-1+2kc)e=0$.
+
+\begin{lemma}\label{lem:simplex}
+Let $\Phi:\mathbb R^k\to M_b(\mathbb C)$ be a real-linear map satisfying
+\[
+ \Phi(x)\Phi(y)^*+\Phi(y)\Phi(x)^*=2\langle x,y\rangle 1_b.
+\]
+Then the matrices $Q_t=\Phi(x_t)$ satisfy the hypotheses of Lemma~\ref{lem:border}.
+\end{lemma}
+\begin{proof}
+The relation with $y=x$ gives $\Phi(x)\Phi(x)^*=\|x\|^2 1_b$. Thus each $Q_t$ is unitary and $\sum_t Q_t=0$ by linearity. In the correlation at shift $h$, the involution $t\to -t-h$ replaces $Q_{t+h}Q_t^*$ with $Q_tQ_{t+h}^*$ since $x_{-t}=x_t$. Averaging the 2 expressions gives
+\[
+ \sum_t Q_{t+h}Q_t^*=\left(\sum_t\langle x_{t+h},x_t\rangle\right)1_b .
+\]
+Suppose $h\ne0$. The indices $t=0,-h$ contribute $-c$ each. Among the remaining indices, the equality of the 2 sign pairs is equivalent to $2t=-h$. It has exactly one solution since $m$ is odd, and its contribution is $1$. Each of the other $m-3$ terms is the inner product of 2 distinct simplex classes, namely $c^2-(1-c^2)/(k-1)$. Thus the correlation is independent of $h\ne0$, including when $h$ is a nonunit of $\mathbb Z_m$. Summing over all $h$ gives $(\sum_t Q_t)(\sum_t Q_t)^*=0$. The zero-shift term is $m\,1_b$, hence the common nonzero-shift value is $-m\,1_b/(m-1)$.
+\end{proof}
+
+Put $h=[(k-1)/2]$ and $b=2^h$. Take $k-1$ pairwise anticommuting self-adjoint unitaries $\Gamma_1,\ldots,\Gamma_{k-1}$ of order $b$. The Pauli construction in the proof of Theorem~\ref{thm:odd} gives $2h+1$ such matrices, including the scalar $1$ when $h=0$. Set
+\[
+ \Phi(x)=x_1 1_b+i\sum_{j=2}^k x_j\Gamma_{j-1}.
+\]
+In $\Phi(x)\Phi(y)^*+\Phi(y)\Phi(x)^*$ the terms linear in the $\Gamma_j$ cancel, and their anticommutation relations reduce the remaining sum to $2\langle x,y\rangle1_b$. Thus Lemma~\ref{lem:simplex} applies.
+
+\begin{thm}\label{thm:even}
+For every even $d\ge6$ there is a symmetric commuting square on the $d$-star with one infinite arm, with horizontal multiplicity $2^{[(d-4)/4]}$. Its horizontal limits give an $A_\infty$ subfactor $P\subset R$ with
+\[
+ N=[R:P]=\frac{(d-1)^2}{d-2}=d+\frac{1}{d-2}.
+\]
+In particular these rational noninteger indices have unbounded reduced denominators.
+\end{thm}
+\begin{proof}
+Since $d=2k+2$, we have $h=[(d-4)/4]$. Lemmas~\ref{lem:border} and~\ref{lem:simplex} give the square at the stated multiplicity. Put $r=(m-1)^{-1/2}$. Give the center weight $1$, each leaf weight $1/(mr)$ and the successive arm vertices weights $r,r^2,\ldots$. These weights form an eigenvector with eigenvalue $mr$, since $r^{-1}+r=mr$ at the center and along the arm. The vector is positive and summable, so the edge estimate in Section~\ref{sec:cells} gives $\|G\|=mr$. The countable commuting-square construction gives an inclusion of hyperfinite factors with index $N=\|G\|^2=m^2/(m-1)$ \cite{Stojanovic21}. A leaf has a row sum of one, so the inclusion is irreducible by \cite{Stojanovic21}.
+
+For each radius $l$, take an even and an odd vertex at distance greater than $l$ from the center on the arm. Both radius-$l$ balls are paths of length $2l$. Since $N>4$, the criterion of Nicoara and Popa \cite{NicoaraPopa26} gives principal and dual principal graphs $A_\infty$. Finally $(d-1)^2=1(d-2)$, giving the asserted reduced denominator.
+\end{proof}
+
+For any such square, the normalized trace on its $l$-box spaces satisfies
+\[
+ (d-1)^l\tau(p)\in\mathbb Z\qquad(p\text{ a projection in }P_{l,+}\text{ or }P_{l,-})
+\]
+as in \cite{NicoaraPopa26}. Indeed, put $t=d-2$ and $q=\sqrt t$, so $\sqrt N=q+q^{-1}$. In the Temperley--Lieb path model, a minimal projection in the block at depth $j$ of the $l$-box space has trace
+\[
+ \frac{q^j+q^{j-2}+\cdots+q^{-j}}{(q+q^{-1})^l}
+ =\frac{t^{(l-j)/2}(1+t+\cdots+t^j)}{(d-1)^l}.
+\]
+Here $0\le j\le l$ and $l-j$ is even. Summing minimal projections gives the assertion. For the 8-star of index $49/6$, the trace denominators therefore divide $7^l$.
+
+For $d=10$ the 4 sign pairs in $\mathbb Z_9$ correspond to the vertices of a regular tetrahedron. This gives a 2nd quaternionic realization.
+
+\begin{prop}\label{prop:ten}
+The $10$-star admits a symmetric commuting square of horizontal multiplicity $2$. Its subfactor is $A_\infty$ and has index $81/8$.
+\end{prop}
+\begin{proof}
+Identify the pure quaternions with $\mathbb R^3$. Take the 4 vectors
+\[
+ u_1=\frac{(1,1,1)}{\sqrt3},\quad u_2=\frac{(1,-1,-1)}{\sqrt3},\quad
+ u_3=\frac{(-1,1,-1)}{\sqrt3},\quad u_4=\frac{(-1,-1,1)}{\sqrt3}.
+\]
+For $1\le a\le4$ put $q_a=q_{-a}=(1+\sqrt{63}\,u_a)/8$ in $\mathbb H$, and put $q_0=-1$. The indices lie in $\mathbb Z_9$. Each quaternion has norm one and $\sum_t q_t=0$. The inner products in $\mathbb R^4$ are $-1/8$ with $q_0$ and $(1-63/3)/64=-5/16$ between distinct nonzero sign classes. As in Lemma~\ref{lem:correlations}, pairing $t$ with $-t-h$ makes the correlation real. For every $h\ne0$ it is therefore
+\[
+ 2(-1/8)+1+6(-5/16)=-9/8.
+\]
+Apply Lemma~\ref{lem:border} with $Q_t=\rho(q_t)$, $m=9$, $b=2$. The interior and border coefficients are $\sqrt8/9$ and $1/3$, respectively, giving a unitary of order $20$. The index and graph conclusions follow from the weight and tail arguments in the proof of Theorem~\ref{thm:even}.
+\end{proof}
+
+\section{Two real bases for the odd stars}
+\label{sec:odd}
+For odd $d$ the cyclic group indexing the interior has even order $m=d-1$. The equation $2t=-h$ in the proof of Lemma~\ref{lem:simplex} then has either 2 solutions or none. We use different bases for the row and column coordinates of the central block. One basis supplies orthogonality of block rows, and the 2 bases together give the same norm to every block.
+
+Let $e=m^{-1/2}(1,\ldots,1)^t$ and let $U=(u_a)$ and $V=(v_a)$ be real $m$ by $m-1$ matrices whose columns are orthonormal bases of $e^\perp$. In particular,
+\[
+ U^tU=V^tV=1_{m-1},\qquad
+ UU^t=VV^t=1_m-ee^t.
+\]
+We first record the condition on their entries that suffices for the connection.
+
+\begin{lemma}\label{lem:twobases}
+Suppose that $\sum_{a=1}^{m-1}u_a(i)^2v_a(j)^2=(m-1)/m^2$ for all $i,j$. Let $\Phi_1,\ldots,\Phi_{m-1}\in M_b(\mathbb C)$ satisfy $\Phi_a\Phi_c^*+\Phi_c\Phi_a^*=2\delta_{ac}1_b$. Then the $d$-star admits a symmetric commuting square of horizontal multiplicity $b$.
+\end{lemma}
+\begin{proof}
+Put $E=e\otimes 1_b$ and form the $m$ by $m$ array of blocks
+\[
+ Y_{ij}=\sum_{a=1}^{m-1}u_a(i)v_a(j)\Phi_a.
+\]
+The coefficients are real, so the relations give $Y_{ij}Y_{ij}^*=\sum_a u_a(i)^2v_a(j)^2 1_b$. This gives the required interior modulus $\sqrt{m-1}/m$. On summing over the column index, orthogonality of the $v_a$ gives
+\[
+ (YY^*)_{il}=\sum_a u_a(i)u_a(l)\Phi_a\Phi_a^*
+             =(\delta_{il}-e_i e_l)1_b .
+\]
+Since $V^te=0$, we have $YE=0$. Thus $YY^*=1_{mb}-EE^*$ and $E^*E=1_b$. The square matrix
+\[
+ W=\begin{pmatrix}Y&E\\ E^*&0\end{pmatrix}
+\]
+satisfies $WW^*=1_{db}$. Its border blocks are $m^{-1/2}1_b$ and its last corner vanishes. This is the central unitary prescribed by Stojanovic's criterion \cite{Stojanovic21}. The remaining cells are the interchanges and identity blocks of Section~\ref{sec:cells}.
+\end{proof}
+
+We now construct the 2 bases. Write $m=2s$, index the rows of $U$ by $0\le i<m$, and use $s-1$ pairs of columns and one last column. In pair $k$, $1\le k<s$, put
+\[
+ u_{k1}(i)=\sqrt{2/m}\cos(2\pi ki/m),\qquad
+ u_{k2}(i)=\sqrt{2/m}\sin(2\pi ki/m),\qquad
+ u_*(i)=(-1)^i/\sqrt m .
+\]
+These are the nonconstant vectors of the real Fourier basis. For $V$, take any real orthonormal basis $f_1,\ldots,f_{s-1}$ of the zero-sum subspace of $\mathbb R^s$. With $w=(1,\ldots,1)\in\mathbb R^s$, put
+\[
+ v_{k1}=2^{-1/2}(f_k,f_k),\qquad
+ v_{k2}=2^{-1/2}(f_k,-f_k),\qquad
+ v_*=m^{-1/2}(w,-w).
+\]
+The constant vector, these pairs, and $v_*$ are orthonormal and fill $\mathbb R^{m}$. For a row $j$ in either half, write $r$ for its position within that half. The squared entries in each $v$-pair agree, while the squares in the corresponding $u$-pair sum to $2/m$. Their contribution, including the last column, is therefore
+\[
+ \sum_a u_a(i)^2 v_a(j)^2
+   =\frac{1}{m}\sum_{k=1}^{s-1} f_k(r)^2+\frac{1}{m^2}
+   =\frac{1-1/s}{m}+\frac{1}{m^2}
+   =\frac{m-1}{m^2}.
+\]
+The middle equality is the diagonal entry of the projection onto the zero-sum subspace of $\mathbb R^s$. This proves the entrywise identity for all $m^2$ blocks.
+
+\begin{thm}\label{thm:odd}
+For every odd $d\ge5$, the $d$-star with one infinite arm admits a symmetric commuting square of horizontal multiplicity $2^{(d-3)/2}$. Its subfactor of $R$ has index $N=(d-1)^2/(d-2)$ and principal and dual principal graphs $A_\infty$.
+\end{thm}
+\begin{proof}
+We need $m-1=2s-1$ Clifford generators. Set $h=s-1$ and take the Pauli matrices
+\[
+ X=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+ Y_0=\begin{pmatrix}0&-i\\i&0\end{pmatrix},\qquad
+ Z=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+\]
+For $1\le j\le h$ use $Z^{\otimes(j-1)}\otimes T\otimes 1_2^{\otimes(h-j)}$ with $T=X,Y_0$, and take $Z^{\otimes h}$ as the last generator. Each of the resulting $2h+1$ matrices is a self-adjoint unitary. 2 distinct matrices anticommute at the first tensor position with different nonidentity Pauli factors and commute at all other positions. Their order is $2^h=2^{(d-3)/2}$. Lemma~\ref{lem:twobases} now applies.
+
+The vertical graph and its trace weights are as in the proof of Theorem~\ref{thm:even}. The arm ratio is $(m-1)^{-1/2}$ and the graph norm is $m/\sqrt{m-1}$. The summable weights give hyperfinite factors, a leaf gives irreducibility, and the infinite arm gives $A_\infty$ on both sides by the path criterion of Nicoara and Popa \cite{NicoaraPopa26}. Thus $N=\|G\|^2=m^2/(m-1)$.
+\end{proof}
+
+For $d=11,13$ the construction gives $100/9$ and $144/11$ at multiplicities $16$ and $32$. Stojanovic's scalar constructions give the smaller multiplicity $1$ at $d=5,7,9$ \cite{Stojanovic21}. Together with Bisch's 4-star and Arhancet's even stars \cite{Arhancet26,Bisch94}, these odd stars give the index $d+1/(d-2)$ for every $d\ge4$. In particular every integer $q\ge2$ occurs as the reduced denominator of the star index $N=q+2+1/q$. For even $d=6,8,10,12,14,16$, Theorem~\ref{thm:even} gives multiplicities $1,2,2,4,4,8$, respectively. These are upper bounds for the least horizontal multiplicity $b_d$. It remains open whether $b_d$ stays bounded as $d$ increases.
+
+\section{The index 5.04891...}
+\label{sec:target}
+We now construct a commuting square at the algebraic integer in Table~\ref{tab:exception} given by
+\[
+ N = \left(\frac{\sin(3\pi/7)}{\sin(\pi/7)}\right)^2
+      =5.04891\ldots .
+\]
+The dimension of the positive $3$-box space $P_{3,+}$ distinguishes the possible principal graphs at this index.
+
+\begin{prop}\label{prop:test}
+An irreducible subfactor of index $N$ has principal graph $A_\infty$ if and only if $\dim P_{3,+}=5$.
+\end{prop}
+\begin{proof}
+The classification of Afzaly, Morrison and Penneys \cite{AfzalyMorrisonPenneys23} gives $2$ finite-depth possibilities at $N$, up to complex conjugation. For an inclusion from a simple object $V$, the first 2 dimensions in question are those of $End(V\otimes\bar V)$ and $End(V\otimes\bar V\otimes V)$.
+
+In $\mathfrak{su}(2)_5$ take $V=V_2$, with labels $0,\ldots,5$. The fusion rules give $V_2^2=V_0\oplus V_2\oplus V_4$ and $V_4\otimes V_2=V_2\oplus V_4$. Thus $V_2^3=V_0\oplus3V_2\oplus2V_4$. The endomorphism dimensions are $3$ and $1+9+4=14$. In $\mathfrak{su}(3)_4$ take $V=V_{1,0}$. Here $V\otimes\bar V=1\oplus V_{1,1}$ and $V_{1,1}\otimes V=V_{2,1}\oplus V_{0,2}\oplus V$. The dimensions are $2$ and $4+1+1=6$. All the displayed highest weights are within the level bound. Finally the Temperley--Lieb dimensions are $2$ and $5$ since $N>4$. The 3 alternatives are distinguished at depth 3.
+\end{proof}
+
+A 6-vertex graph realizes the required norm.
+
+\begin{prop}\label{prop:sixvertex}
+The bipartite graph with incidence matrix
+\[
+ B=\begin{pmatrix}0&1&0\\1&1&1\\0&1&1\end{pmatrix}
+\]
+has squared norm $N$. With the first row as root, the multiplicities of paths of length $3$ to the $3$ column vertices are $(1,3,2)$.
+\end{prop}
+\begin{proof}
+The characteristic polynomial of $BB^t$ is
+\[
+ \det(t\,1_3-BB^t)=t^3-6t^2+5t-1,
+\]
+whose largest root is $N$ by Table~\ref{tab:exception}. Thus $\|B\|^2=N$. Starting at $e_1=(1,0,0)$ gives
+\[
+ e_1B=(0,1,0),\qquad e_1BB^t=(1,1,1),\qquad
+ e_1BB^tB=(1,3,2).
+\]
+On the labels $(V_0,V_2,V_4)$ of $\mathfrak{su}(2)_5$, $B$ is multiplication by $V_2$ by the fusion rules above. Its finite-depth connection therefore has $\dim P_{3,+}=1^2+3^2+2^2=14$.
+\end{proof}
+
+An $A_\infty$ realization on $B$ itself would require a different connection. By Proposition~\ref{prop:test}, it would suffice to find an irreducible square with vertical matrix $B$ and $\dim P_{3,+}=5$.
+
+The graph of $B$ has a single cycle, of length $4$. We take its connected double cover in the vertical direction. In the horizontal direction we allow each edge to join any pair of sheets.
+
+\begin{prop}\label{prop:doublecover}
+Let $J$ be the $2$ by $2$ all-ones matrix and let $S$ interchange the $2$ coordinates. The matrices
+\[
+ V=\begin{pmatrix}0&1_2&0\\1_2&1_2&1_2\\0&1_2&S\end{pmatrix},
+ \qquad H=\begin{pmatrix}0&J&0\\J&J&J\\0&J&J\end{pmatrix}
+\]
+are the vertical and horizontal inclusion matrices, respectively, of a finite symmetric commuting square. Horizontal iteration gives an irreducible inclusion of hyperfinite factors of index $N=(\sin(3\pi/7)/\sin(\pi/7))^2$. The $2$ leaves above the first row of $B$ are at distance $6$ in the vertical graph.
+\end{prop}
+\begin{proof}
+We first describe the connection downstairs, with $B$ on all $4$ sides. Use the labels $0,2,4$ of Proposition~\ref{prop:sixvertex}, and put $q=e^{\pi i/7}$ and $d_i=\sin((i+1)\pi/7)/\sin(\pi/7)$. These are the quantum dimensions, so $Bd=\sqrt N\,d$ by the fusion rule for $V_2$.
+
+Write $i,j,k,l$ for the corners in cyclic order. The paths from $i$ to $k$ go through $j$ or $l$. Use doubled spin labels and the real quantum $6j$-symbols in the unitary Racah--Wigner normalization. The entries are
+\[
+ u^{(i,k)}_{jl}=\sqrt{d_jd_l}\,
+ \left\{\begin{matrix}i&2&j\\ k&2&l\end{matrix}\right\}_q .
+\]
+For fixed $i,k$ the admissible intermediate labels index an orthogonal matrix by the $6j$ orthogonality relation \cite{TaylorWoodward}. Rotation multiplies the entry by $\sqrt{d_id_k/(d_jd_l)}$. Interchanging the first and last columns of the symbol leaves it unchanged by tetrahedral symmetry. Thus the rotated matrix with fixed $j,l$ is the orthogonal block with intermediate labels $i,k$. This gives the base biunitary.
+
+Upstairs label each vertex by a base label and a sheet in $\{0,1\}$. On every vertical edge the sheet is preserved except on the edge from row $4$ to column $4$, where it is switched. For each horizontal base edge all $4$ pairs of sheets occur. Give a lifted cell the entry of its base cell. Fix 2 opposite corners upstairs and a base path of length $2$ between their images. Its vertical edge adjoins one of the fixed corners and determines the intermediate sheet uniquely. Its horizontal edge then joins this sheet to the other fixed corner. Forgetting the sheets is therefore a bijection on each of the $2$ path bases. The argument applies to either pair of opposite corners.
+
+To check the trace factors, let $w$ repeat $d_i$ on both sheets of each label $i$. Then $Vw=\sqrt N\,w$ and $Hw=2\sqrt N\,w$. With the lower left algebra abelian, take the minimal-projection trace vectors at the lower left, lower right, upper left and upper right to be proportional, with one common normalization, to
+\[
+ w,\qquad \frac{w}{2\sqrt N},\qquad \frac{w}{\sqrt N},\qquad \frac{w}{2N}.
+\]
+These vectors are compatible with all $4$ inclusions. The factors cancel in the rotation ratio, leaving $\sqrt{d_id_k/(d_jd_l)}$ as downstairs. Hence both families of lifted blocks are permutations of the rows and columns of the corresponding base blocks. The matrices $V,H$ are symmetric and commute since $SJ=JS=J$. The biunitary criterion now gives the symmetric commuting square \cite{Ocneanu89,Schou90}.
+
+The graph of $V$ is connected because the switch occurs on the unique cycle. The graph of $H$ is connected because $B$ is connected and every horizontal edge permits a change of sheet. The horizontal limits are therefore hyperfinite factors and the index of their inclusion is $\|V\|^2=N$. Each lift of the first row is a leaf. The leaf estimate of Proposition~\ref{prop:tower} gives irreducibility.
+
+The $4$-cycle of $B$ lifts to an $8$-cycle. The lifts $a,b$ of the first even leaf attach to opposite vertices of this cycle, giving $2$ shortest paths of length $1+4+1=6$. In terms of the matrix $T=VV^t$, the corresponding path counts are
+\[
+ T_{ab}=(T^2)_{ab}=0,\qquad (T^3)_{ab}=2.\qedhere
+\]
+\end{proof}
+
+We use the distance between these leaves to determine the standard invariant.
+
+\begin{thm}\label{thm:coverindex}
+There is a finite commuting square whose horizontal limits give an irreducible subfactor $P\subset R$ of index
+\[
+ N=[R:P]=\left(\frac{\sin(3\pi/7)}{\sin(\pi/7)}\right)^2
+\]
+with principal graph $A_\infty$.
+\end{thm}
+\begin{proof}
+Take the irreducible inclusion of Proposition~\ref{prop:doublecover}. By the embedding theorem of Bisch and Cáceres \cite{BischCaceres24}, the subfactor planar algebra embeds in the graph planar algebra of $V$. If the subfactor has finite depth, the theorem of Grossman, Morrison, Penneys, Peters and Snyder \cite{GMPPS} then makes $V$ the fusion graph of the generating object $X$ on a module category, as in \cite{Caceres24}. Write $Y=X\bar X$ on the even side, so that one action of $Y$ counts paths of length $2$ between even vertices. If every even simple object is a summand of $Y^r$, any 2 even vertices of this connected graph are at distance at most $2r$. Indeed, a path from $a$ to $b$ gives an occurrence of $b$ in the action of some power of $Y$ on $a$. A simple summand of that power gives the same occurrence, and it occurs in $Y^r$.
+
+The $2$ finite-depth possibilities from the classification \cite{AfzalyMorrisonPenneys23} have different bounds. In $\mathfrak{su}(2)_5$ the object $X=V_2$ is self-dual and $Y=V_0\oplus V_2\oplus V_4$ contains every even simple. The distance bound is $2$.
+
+In $\mathfrak{su}(3)_4$ take $X=V_{1,0}$, so $Y=V_{0,0}\oplus V_{1,1}$. Tensoring $V_{p,q}$ by $X$ gives the labels $(p+1,q),(p-1,q+1),(p,q-1)$ that lie in the level-$4$ alcove $p,q\ge0$, $p+q\le4$. Tensoring by $\bar X$ reverses these edges. Starting at $V_{0,0}$ and applying $X,\bar X,X,\bar X$ in order gives
+\[
+ Y^2=2V_{0,0}\oplus4V_{1,1}\oplus V_{3,0}\oplus V_{0,3}\oplus V_{2,2}.
+\]
+For every summand $V_{p,q}$ of a power of $Y$ we have $p=q(3)$, and the displayed list contains every such label in the alcove. The distance bound is $4$. The conjugate choice $X=V_{0,1}$ gives the same bound.
+
+The distance $6$ excludes both possibilities. By the small-index classification, the remaining irreducible standard invariant at $N$ has principal graph $A_\infty$ \cite{AfzalyMorrisonPenneys23}.
+\end{proof}
+
+We finish by comparing the double cover with the stars of Section~\ref{sec:chronology}.
+
+\begin{thm}\label{thm:fourarm}
+No simply-laced star with arms of positive finite or infinite length has squared norm $N=(\sin(3\pi/7)/\sin(\pi/7))^2$.
+\end{thm}
+\begin{proof}
+Squared norm is monotone under subgraph inclusion. A star with at most $3$ arms is a subgraph of the star with $3$ infinite arms, of squared norm $9/2$ (use $3a_\infty=1$ in the arm formula of Section~\ref{sec:chronology}). With $5$ arms of length one the squared norm is $5$. Any other $5$-arm star contains $(1,1,1,1,2)$, of squared norm $3+\sqrt5$ by the equation $4/t+1/(t-1)=1$. A star with at least $6$ arms contains the $6$-arm star with all arms of length one, of squared norm $6$. Since $5<N<3+\sqrt5$, only the $4$-arm case remains.
+
+For $4$ arms of lengths $l_1,\ldots,l_4$, the central equation of Section~\ref{sec:chronology} requires $\sum_{j=1}^4 a_{l_j}=1$. Since $N>4$, the decaying solution on each infinite arm is the square-summable one. Group the arm lengths into the classes $1,2,3,4,5^+$, where $5^+$ includes infinity and all finite lengths at least $5$. The entries below bound $10^6 a_l$.
+\[
+\begin{array}{c|rrrrr}
+ l & 1 & 2 & 3 & 4 & 5^+\\ \hline
+ \text{lower} &198062&246979&263023&268749&270854\\
+ \text{upper} &198063&246980&263024&268750&272102
+\end{array}
+\] To verify the bounds, bracket $N$ by $50489173/10^7$ and $50489174/10^7$ using its cubic. Iterate the recurrence at the 2 endpoints, using that $a_l$ increases with $l$ and decreases with $N$. For the last upper bound, $c=272102/10^6$ satisfies $c<1/2$ and $c(1-c)>10^7/50489173$. For a sorted quadruple, write $5$ for $5^+$. The maximal quadruples whose upper sum is less than $10^6$ and the minimal ones whose lower sum exceeds $10^6$ are respectively
+\[
+ \begin{gathered}
+ (1,2,5,5),\ (1,3,3,5),\ (1,3,4,4),\ (2,2,2,2),\\
+ (1,3,4,5),\ (1,4,4,4),\ (2,2,2,3).
+ \end{gathered}
+\]
+Every sorted quadruple is coordinatewise below one in the first line or above one in the 2nd. Thus the sum of the 4 arm ratios is always strictly below or strictly above $1$.
+\end{proof}
+
+{\linespread{0.965}\small\normalfont\color{black}
+\hypersetup{allcolors=black}
+\begin{thebibliography}{99}
+\addcontentsline{toc}{section}{References}
+
+\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{AfzalyMorrisonPenneys23} N. Afzaly, K. Morrison and D. Penneys, The classification of subfactors with index at most $5\frac14$, \emph{Mem. Amer. Math. Soc.} \textbf{284} (2023), no.~1405.
+\bibitem{Arhancet26} C. Arhancet, On Temperley-Lieb subfactors having rational index, \href{https://hexagonmath.org/2612.00819v1}{Hexagon 2612.00819} (2026).
+\bibitem{AsaedaHaagerup99} M. Asaeda and U. Haagerup, Exotic subfactors of finite depth with Jones indices $(5+\sqrt{13})/2$ and $(5+\sqrt{17})/2$, \emph{Comm. Math. Phys.} \textbf{202} (1999), 1--63.
+\bibitem{Generic99} T. Banica, Symmetries of a generic coaction, \emph{Math. Ann.} \textbf{314} (1999), 763--780.
+\bibitem{CSQ} T. Banica, Compact Kac algebras and commuting squares, \emph{J. Funct. Anal.} \textbf{176} (2000), 80--99.
+\bibitem{Kac01} T. Banica, Subfactors associated to compact Kac algebras, \emph{Integral Equations Operator Theory} \textbf{39} (2001), 1--14.
+\bibitem{FourPoints} T. Banica and J. Bichon, Quantum groups acting on 4 points, \emph{J. Reine Angew. Math.} \textbf{626} (2009), 75--114.
+\bibitem{HopfImages} T. Banica and J. Bichon, Hopf images and inner faithful representations, \emph{Glasg. Math. J.} \textbf{52} (2010), 677--703.
+\bibitem{Model34} T. Banica and GPT 6.2, The modeling conjecture for quantum permutation groups, \href{https://hexagonmath.org/2612.00200v1}{Hexagon 2612.00200} (2026).
+\bibitem{BanicaOpus26} Banica and Opus, Spin model unification of Hadamard matrix invariants, \href{https://hexagonmath.org/2611.01328v1}{Hexagon 2611.01328} (2026).
+\bibitem{Bisch94} D. Bisch, An example of an irreducible subfactor of the hyperfinite ${\rm II}_1$ factor with rational, noninteger index, \emph{J. Reine Angew. Math.} \textbf{455} (1994), 21--34.
+\bibitem{BischCaceres24} D. Bisch and J. Cáceres, Graph planar algebra embeddings and infinite depth subfactors, \emph{Internat. J. Math.} \textbf{36} (2025), 2550052.
+\bibitem{BischCaceres25} D. Bisch and J. Cáceres, New hyperfinite subfactors with infinite depth, \href{https://arxiv.org/abs/2509.00227}{arXiv:2509.00227} (2025).
+\bibitem{BischNicoaraPetrescu26} D. Bisch and R. Nicoara, Invariants of subfactors associated to Petrescu's Hadamard matrices of order $7$, \href{https://arxiv.org/abs/2611.25638}{arXiv:2611.25638} (2026).
+\bibitem{BischNicoaraReal26} D. Bisch and R. Nicoara, Subfactor symmetries of real Hadamard matrices, \href{https://arxiv.org/abs/2611.25616}{arXiv:2611.25616} (2026).
+\bibitem{BCF20} M. Brannan, A. Chirvasitu and A. Freslon, Topological generation and matrix models for quantum reflection groups, \emph{Adv. Math.} \textbf{363} (2020), 106982.
+\bibitem{Caceres24} J. Cáceres, Graph planar algebra embeddings and new $A_\infty$ subfactors, Ph.D. thesis, Vanderbilt University (2024).
+\bibitem{Connes76} A. Connes, Classification of injective factors. Cases ${\rm II}_1$, $\mathrm{II}_\infty$, $\mathrm{III}_\lambda$, $\lambda\ne1$, \emph{Ann. of Math.} \textbf{104} (1976), 73--115.
+\bibitem{GMPPS} P. Grossman, S. Morrison, D. Penneys, E. Peters and N. Snyder, The Extended Haagerup fusion categories, \emph{Ann. Sci. Éc. Norm. Supér.} \textbf{56} (2023), 589--664.
+\bibitem{Haagerup94} U. Haagerup, Principal graphs of subfactors in the index range $4<[M:N]<3+\sqrt2$, Subfactors (Kyuzeso, 1993), World Scientific (1994), 1--38.
+\bibitem{HaagerupSchou89} U. Haagerup and J.K. Schou, Some new subfactors of the hyperfinite ${\rm II}_1$ factor, preprint (1989).
+\bibitem{Jones83} V.F.R. Jones, Index for subfactors, \emph{Invent. Math.} \textbf{72} (1983), 1--25.
+\bibitem{JonesAnnular} V.F.R. Jones, The annular structure of subfactors, Essays on geometry and related topics, \emph{Monogr. Enseign. Math.} \textbf{38} (2001), 401--463.
+\bibitem{JonesPlanar} V.F.R. Jones, Planar algebras, I, \href{https://arxiv.org/abs/math/9909027}{arXiv:math/9909027} (1999).
+\bibitem{JonesMorrisonSnyder14} V.F.R. Jones, S. Morrison and N. Snyder, The classification of subfactors of index at most $5$, \emph{Bull. Amer. Math. Soc.} \textbf{51} (2014), 277--327.
+\bibitem{JoS97} V.F.R. Jones and V.S. Sunder, Introduction to subfactors, \emph{London Math. Soc. Lecture Note Ser.} \textbf{234}, Cambridge University Press (1997).
+\bibitem{Kitamura26} K. Kitamura, Classifiable $C^*$-algebras have quantum symmetries, \href{https://arxiv.org/abs/2609.16999}{arXiv:2609.16999} (2026).
+\bibitem{LampioEtAl20} P.H.J. Lampio, P.R.J. Östergård and F. Szöllősi, Orderly generation of Butson Hadamard matrices, \emph{Math. Comp.} \textbf{89} (2020), 313--331.
+\bibitem{LMP15} Z. Liu, S. Morrison and D. Penneys, 1-supertransitive subfactors with index at most $6\frac15$, \emph{Comm. Math. Phys.} \textbf{334} (2015), 889--922.
+\bibitem{Montgomery21} M. Montgomery, The spectrum of spin model angle operators, \href{https://arxiv.org/abs/2110.06720}{arXiv:2110.06720} (2021).
+\bibitem{MurrayVN43} F.J. Murray and J. von Neumann, On rings of operators. IV, \emph{Ann. of Math.} \textbf{44} (1943), 716--808.
+\bibitem{Nicoara26} R. Nicoara, Intersections of standard invariants of commuting square subfactors, \href{https://arxiv.org/abs/2612.06034}{arXiv:2612.06034} (2026).
+\bibitem{NicoaraPopa26} R. Nicoara and S. Popa, Rigidity phenomena for weighted graphs of commuting-square subfactors, \href{https://arxiv.org/abs/2612.02129}{arXiv:2612.02129} (2026).
+\bibitem{Ocneanu89} A. Ocneanu, Quantized groups, string algebras, and Galois theory for algebras, Operator algebras and applications, Vol.~2, \emph{London Math. Soc. Lecture Note Ser.} \textbf{136} (1989), 119--172.
+\bibitem{Ocneanu91} A. Ocneanu, Quantum symmetry, differential geometry of finite graphs and classification of subfactors, notes recorded by Y. Kawahigashi, \emph{University of Tokyo Seminary Notes} \textbf{45} (1991).
+\bibitem{PimsnerPopa91} M. Pimsner and S. Popa, Finite dimensional approximation of pairs of algebras and obstructions for the index, \emph{J. Funct. Anal.} \textbf{98} (1991), 270--291.
+\bibitem{Popa93} S. Popa, Markov traces on universal Jones algebras and subfactors of finite index, \emph{Invent. Math.} \textbf{111} (1993), 375--405.
+\bibitem{PopaActa94} S. Popa, Classification of amenable subfactors of type II, \emph{Acta Math.} \textbf{172} (1994), 163--255.
+\bibitem{Popa95} S. Popa, Some ergodic properties for infinite graphs associated with subfactors, \emph{Ergodic Theory Dynam. Systems} \textbf{15} (1995), 993--1003.
+\bibitem{PopaICM90} S. Popa, Subfactors and classification in von Neumann algebras, Proc. Internat. Congress Math., Kyoto (1990), 987--996.
+\bibitem{Popa23} S. Popa, $\mathrm W^*$-representations of subfactors and restrictions on the Jones index, \emph{Enseign. Math.} \textbf{69} (2023), 149--215.
+\bibitem{PopaShlyakhtenko03} S. Popa and D. Shlyakhtenko, Universal properties of $L(F_\infty)$ in subfactor theory, \emph{Acta Math.} \textbf{191} (2003), 225--257.
+\bibitem{Schou90} J.K. Schou, Commuting squares and index for subfactors, Ph.D. thesis, Odense University (1990).
+\bibitem{Stojanovic21} H. Stojanovic, New examples of irreducible subfactors of the hyperfinite ${\rm II}_1$ factor with rational, non-integer index, Ph.D. thesis, Vanderbilt University (2021).
+\bibitem{TaylorWoodward} Y.U. Taylor and C.T. Woodward, $6j$ symbols for $U_q(\mathfrak{sl}_2)$ and non-Euclidean tetrahedra, \emph{Selecta Math.} \textbf{11} (2006), 539--571.
+\bibitem{Vaes05} S. Vaes, Strictly outer actions of groups and quantum groups, \emph{J. Reine Angew. Math.} \textbf{578} (2005), 147--184.
+\bibitem{Wang98} S. Wang, Quantum symmetry groups of finite spaces, \emph{Comm. Math. Phys.} \textbf{195} (1998), 195--211.
+\bibitem{Wassermann89} A.J. Wassermann, Coactions and Yang-Baxter equations for ergodic actions and subfactors, Operator algebras and applications, Vol.~2, \emph{London Math. Soc. Lecture Note Ser.} \textbf{136} (1989), 203--236.
+\bibitem{Wenzl88} H. Wenzl, Hecke algebras of type $A_n$ and subfactors, \emph{Invent. Math.} \textbf{92} (1988), 349--383.
+\end{thebibliography}
+}
+\end{document}

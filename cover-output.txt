@@ -1,0 +1,12 @@
+B = [[0, 1, 0], [1, 1, 1], [0, 1, 1]]
+B d = sqrt(N) d: True
+base connection biunitary: True
+V symmetric, H symmetric, VH = HV: True True True
+Vw = sqrt(N) w, Hw = 2 sqrt(N) w: True True
+||V||^2 = 5.048917339522318  N = 5.048917339522306
+trace vectors compatible: True
+lifted connection biunitary: True
+vertical graph connected: True  distance between lifts of even leaf 0: 6
+T_ab, (T^2)_ab, (T^3)_ab: 0 0 2
+horizontal graph connected: True
+e1 B B^t B = [1 3 2]  char poly of BB^t: [ 1. -6.  5. -1.]

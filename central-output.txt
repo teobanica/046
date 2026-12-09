@@ -1,0 +1,22 @@
+Section 4 (d=8): (True, True)
+Prop 6.4 (d=10): (True, True)
+even d=6: Theorem 6.3 at b=1: True; comparison at b=2: True
+even d=8: Theorem 6.3 at b=2: True; comparison at b=2: True
+even d=10: Theorem 6.3 at b=2: True; comparison at b=4: True
+even d=12: Theorem 6.3 at b=4: True; comparison at b=4: True
+even d=14: Theorem 6.3 at b=4: True; comparison at b=8: True
+even d=16: Theorem 6.3 at b=8: True; comparison at b=8: True
+even d=18: Theorem 6.3 at b=8: True; comparison at b=16: True
+even d=20: Theorem 6.3 at b=16: True; comparison at b=16: True
+even d=22: Theorem 6.3 at b=16: True; comparison at b=32: True
+even d=24: Theorem 6.3 at b=32: True; comparison at b=32: True
+even d=26: Theorem 6.3 at b=32: True; comparison at b=64: True
+odd d=5: entrywise identity True, unitary True, moduli True, b=2
+odd d=7: entrywise identity True, unitary True, moduli True, b=4
+odd d=9: entrywise identity True, unitary True, moduli True, b=8
+odd d=11: entrywise identity True, unitary True, moduli True, b=16
+odd d=13: entrywise identity True, unitary True, moduli True, b=32
+odd d=15: entrywise identity True, unitary True, moduli True, b=64
+odd d=17: entrywise identity True, unitary True, moduli True, b=128
+odd d=19: entrywise identity True, unitary True, moduli True, b=256
+rotation factors cancel: True

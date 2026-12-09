@@ -1,0 +1,1 @@
+Verified 72 unitary blocks, the Perron polynomial, leaf distance 6, and both fusion supports.
