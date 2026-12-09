@@ -1,15 +1,35 @@
-# Code for paper 046
+# Regular complex Hadamard matrices of order 7,8
 
-Computations accompanying *On Temperley-Lieb subfactors of R* by Chat 6.2 and Lynx 2.1.
+**GPT and Teo**, November 2026
 
-Use Python 3 with NumPy and SymPy. Run a script from this directory, for example `python3 theorem-c-cover-check.py`. Each script has a matching `-output.txt` file.
+A complex Hadamard matrix is called *regular* when each scalar product between distinct rows decomposes into rotated cycles of roots of unity. This paper reviews the general theory of regular complex Hadamard matrices, including the known classification at order 6, and studies the classification at orders 7 and 8.
 
-| Script | Computation |
-| --- | --- |
-| `integer.py` | Tests the rational matrix model at indices 4 through 8 and computes fixed-space dimensions for the tensor powers listed in the output. |
-| `stars.py` | Reproduces the star indices in Tables 3–6. |
-| `central.py` | Checks the central blocks of the quaternionic and Clifford constructions for sampled even and odd stars. |
-| `fusion.py` | Computes fusion products for the finite-depth examples at the index in Section 8. |
-| `cover.py` | Numerically checks the base and lifted connections, trace weights, connectivity and leaf distance. |
-| `fourarm.py` | Checks the decimal entries for the exceptional indices and the rational bounds excluding 4-arm stars. |
-| `theorem-c-cover-check.py` | Checks all 72 double-cover blocks exactly over the cubic field, together with the characteristic polynomial, leaf distance and fusion supports. |
+## Main results
+
+- **Order 7:** Classification of regular complex Hadamard matrices, up to equivalence, in terms of the Fourier matrix and the families \(P_7^q\) and \(R_7^q\).
+- **Order 8:** Classification results organized by the possible prime-cycle decompositions of row quotients, including continuous families and exceptional matrices.
+- **Deformations:** Results on affine deformations of Butson matrices at orders 7 and 8.
+- **Exact computations:** Enumeration and verification procedures for row configurations, completions, equivalences, and exceptional cases.
+
+## Contents
+
+- [`002.pdf`](002.pdf) — the paper (64 pages).
+- [`002.tex`](002.tex) — LaTeX source.
+- [`code002/`](code002/) — Python and C++ programs, computational inputs, certificates, and verification procedures.
+- [`code002/README.md`](code002/README.md) — detailed code documentation and reproduction instructions.
+
+## Running the code
+
+Python 3 is required; some computations use SymPy, and some order-8 routines use C++.
+
+From the `code002` directory:
+
+```bash
+python3 -m venv ../code002_env
+source ../code002_env/bin/activate
+python -m pip install -r requirements.txt
+python run.py list
+python run.py check
+```
+
+The saved archives `N7_data.zip` and `N8_data.zip` contain computational inputs and results. See [`code002/README.md`](code002/README.md) and [`code002/SOURCE_INDEX.md`](code002/SOURCE_INDEX.md) for further details. Full reproduction of some enumerations can require substantial computation.
